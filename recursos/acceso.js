@@ -22,7 +22,8 @@
   var estado = leer();
   window.JR_ACCESO = {
     // Si el navegador no permite guardar datos (modo privado estricto), no bloqueamos a nadie.
-    desbloqueado: function () { var s = leer(); return !!(s && (s.desbloqueado || s.sinStorage)); },
+    // Recursos de acceso libre: no hace falta registrarse para usarlos.
+    desbloqueado: function () { return true; },
     desbloquear: function (via) { guardar({ desbloqueado: true, via: via || 'email', en: new Date().toISOString() }); },
     // Llamar desde la página de un recurso: si no está desbloqueado, manda al formulario.
     proteger: function (recurso) {
