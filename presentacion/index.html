@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo de presentación oral · Plantilla gratuita | Julián Rosonovich</title>
+<meta name="description" content="Plantilla gratuita para armar la presentación oral de tu trabajo de investigación: portada, introducción, objetivos, métodos, resultados y conclusiones, con pautas en cada diapositiva. Descargala en PowerPoint.">
+<meta property="og:title" content="Modelo de presentación oral · Plantilla gratuita">
+<meta property="og:description" content="Completá cada diapositiva con las pautas básicas y descargá tu presentación en PowerPoint.">
+<link rel="icon" type="image/png" href="/plataforma/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2D51; --navy-2:#163E6B; --teal:#12888C; --teal-soft:#7FD3D3; --mint:#EEF6F6;
+  --ink:#1E2A36; --muted:#5A6B7B; --line:#C9D3DD; --bg:#FFFFFF; --radius:12px; --max:1180px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--navy);margin:0;line-height:1.2}
+a{color:var(--teal);text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
+
+header{border-bottom:1px solid var(--line);background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo img{height:40px;width:auto;display:block}
+.logo-text{display:flex;flex-direction:column;line-height:1.15}
+.logo-text strong{font-family:Montserrat,sans-serif;font-size:16px;font-weight:700}
+.logo-text span{font-size:12px;color:var(--teal);font-weight:600;letter-spacing:.06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:Montserrat,sans-serif;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:#0E7478;color:#fff}
+.btn-ghost{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-light{border-color:var(--line);color:var(--muted);font-size:14px;padding:9px 16px;background:#fff}
+.btn-light:hover{border-color:var(--navy);color:var(--navy)}
+
+.hero{background:var(--navy);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 88% 10%,rgba(18,136,140,.38),transparent 70%)}
+.hero .wrap{position:relative}
+.hero .eyebrow{color:var(--teal-soft)}
+.hero h1{color:#fff;font-size:clamp(30px,4.6vw,46px);margin:12px 0 14px}
+.hero h1 em{font-style:normal;color:var(--teal-soft)}
+.hero p{color:#D5DEE8;max-width:680px;margin:0;font-size:18px}
+.steps-hero{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.steps-hero span{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:6px 14px 6px 6px;font-size:15px;color:#D5DEE8}
+.steps-hero b{width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-size:14px}
+
+main section{padding:40px 0}
+.toolbar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.setup{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:22px;background:#fff}
+.themes{display:flex;gap:8px;flex-wrap:wrap}
+.themes button{display:flex;align-items:center;gap:7px;border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px 6px 7px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+.themes button i{width:18px;height:18px;border-radius:50%;display:block}
+.themes button[aria-pressed="true"]{border-color:var(--navy);font-weight:600}
+
+.rules{border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:22px;background:var(--mint)}
+.rules h2{font-size:19px;margin-bottom:12px}
+.rules-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.rules-grid div{background:#fff;border-radius:10px;padding:12px 14px;font-size:14.5px;color:var(--muted);line-height:1.4}
+.rules-grid b{display:block;font-family:Montserrat,sans-serif;color:var(--navy);font-size:14.5px;margin-bottom:3px}
+
+.sec{border:1px solid var(--line);border-radius:16px;background:#fff;margin-bottom:18px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.sec:focus-within{border-color:var(--teal);box-shadow:0 10px 28px -20px rgba(14,45,81,.45)}
+.sec.off .sec-body{display:none}
+.sec.off{opacity:.75}
+.sec-head{display:flex;align-items:center;gap:12px;padding:14px 18px;background:var(--mint)}
+.snum{flex:none;width:38px;height:38px;border-radius:11px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-weight:700}
+.sec-head h2{font-size:18px;flex:1}
+.sec-head h2 small{font-family:'Source Sans 3',sans-serif;font-weight:600;color:var(--muted);font-size:13px;margin-left:6px}
+.toggle{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer;user-select:none}
+.toggle input{accent-color:var(--teal);width:18px;height:18px}
+.sec-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding:18px 20px 20px}
+.form{display:flex;flex-direction:column;gap:12px;min-width:0}
+.pvcol{min-width:0}
+.pvcol .stick{position:sticky;top:16px}
+.pvcol .cap{font-size:13px;color:var(--muted);margin:8px 2px 0}
+.f{display:flex;flex-direction:column;gap:5px;min-width:0}
+.f>span{font-family:Montserrat,sans-serif;font-weight:600;font-size:13.5px;color:var(--navy)}
+.f>span i{font-style:normal;font-family:'Source Sans 3',sans-serif;font-weight:400;color:var(--muted);font-size:13.5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.row4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mini{border:1px dashed var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px;background:#FBFCFD}
+.mini b{font-family:Montserrat,sans-serif;font-size:12.5px;color:var(--teal)}
+textarea,input[type=text],select{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit;font-size:15.5px;color:var(--ink);background:#FBFCFD}
+textarea{min-height:44px;resize:vertical;line-height:1.4}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--teal);background:#fff}
+.hint{display:flex;gap:10px;align-items:flex-start;background:#F2F7F9;border-left:4px solid var(--teal-soft);border-radius:10px;padding:10px 14px;font-size:14.5px;color:#33414E;line-height:1.45}
+.hint b{color:var(--navy)}
+.lines-note{font-size:13px;color:var(--muted);margin-top:-2px}
+
+.res-item{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px;background:#fff}
+.res-item:last-of-type{margin-bottom:0}
+.res-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.res-top b{font-family:Montserrat,sans-serif;color:var(--navy);font-size:15px}
+.del{border:0;background:none;color:var(--muted);font-size:14px;cursor:pointer;padding:6px 8px;border-radius:8px}
+.del:hover{color:#B3261E;background:var(--mint)}
+.res-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.figrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.figrow label.up{border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;background:#fff;color:var(--navy);font-weight:600}
+.figrow label.up:hover{border-color:var(--teal)}
+.figrow input[type=file]{display:none}
+.add{margin-top:14px;width:100%;border:2px dashed #9FC9CC;border-radius:14px;background:transparent;padding:14px;font-family:Montserrat,sans-serif;font-weight:700;color:var(--teal);font-size:15px;cursor:pointer}
+.add:hover{background:var(--mint)}
+.add:disabled{opacity:.5;cursor:default}
+
+/* Slide preview: coordinates in inches over a 13.333 x 7.5 canvas */
+.slide{position:relative;width:100%;aspect-ratio:16/9;container-type:inline-size;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;box-shadow:0 8px 24px -18px rgba(14,45,81,.6)}
+.slide .e{position:absolute;display:flex;flex-direction:column;overflow:hidden}
+.slide .e p{margin:0;line-height:1.18;white-space:pre-wrap;overflow-wrap:anywhere}
+.slide .e p.bu{padding-left:1.05em;position:relative}
+.slide .e p.bu::before{content:"•";position:absolute;left:.25em}
+.slide .e img{width:100%;height:100%;object-fit:contain;display:block}
+
+.summary{margin-top:26px;background:var(--navy);border-radius:18px;padding:26px 28px;color:#fff;position:relative;overflow:hidden}
+.summary::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 220px at 100% 0%,rgba(18,136,140,.35),transparent 70%)}
+.summary>*{position:relative}
+.summary .eyebrow{color:var(--teal-soft)}
+.counts{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 18px;align-items:center}
+.counts span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 14px;font-size:15px;color:#D5DEE8}
+.counts b{color:#fff}
+.counts select{width:auto;background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.25);padding:5px 10px;font-size:15px}
+.counts select option{color:var(--ink)}
+.checks{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:6px;font-size:15.5px;color:#D5DEE8}
+.checks li::before{content:"•";color:var(--teal-soft);margin-right:8px}
+.checks li.ok::before{content:"✓"}
+.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.thumbs .slide{border-color:rgba(255,255,255,.25);border-radius:4px;box-shadow:none}
+.summary .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.summary .note{font-size:14px;color:#AFC0D2}
+
+.cta{margin-top:26px;background:var(--mint);border-radius:18px;padding:28px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cta h2{font-size:21px;margin-bottom:4px}
+.cta p{margin:0;color:var(--muted)}
+.cta .btn{flex-shrink:0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;background:var(--navy);color:#fff;padding:11px 18px;border-radius:999px;font-size:15px;transition:all .25s;pointer-events:none;z-index:99;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .sec-body,.res-grid{grid-template-columns:1fr}
+  .pvcol .stick{position:static}
+  .setup{grid-template-columns:1fr}
+  .rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .hero{padding:40px 0 46px}
+  .logo-text span{display:none}
+  .sec-body{padding:14px}
+  .row2,.row3{grid-template-columns:1fr}
+  .rules-grid{grid-template-columns:1fr}
+  .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .summary{padding:22px}
+  .summary .actions .btn{flex:1 1 100%}
+  .nav .btn{display:none}
+}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo" aria-label="Volver al inicio">
+      <img src="/plataforma/logo.png" alt="">
+      <span class="logo-text"><strong>Julián Rosonovich</strong><span>EPIDEMIOLOGÍA · METODOLOGÍA</span></span>
+    </a>
+    <a class="btn btn-ghost" href="/recursos/">Más recursos gratis</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Plantilla gratuita</span>
+    <h1>Modelo de <em>presentación oral</em></h1>
+    <p>Armá la presentación de tu trabajo para una jornada o congreso siguiendo las pautas de cada diapositiva. Mirá cómo queda mientras escribís y descargala en PowerPoint, lista para editar.</p>
+    <div class="steps-hero">
+      <span><b>1</b>Portada</span><span><b>2</b>Introducción</span><span><b>3</b>Objetivos</span><span><b>4</b>Métodos</span><span><b>5</b>Resultados</span><span><b>6</b>Conclusiones</span>
+    </div>
+  </div>
+</section>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="toolbar">
+      <p style="margin:0;color:var(--muted);font-size:15px;max-width:640px">Si dejás un campo vacío, la diapositiva sale con una indicación entre corchetes para que la completes después en PowerPoint. Lo que escribís se guarda en este dispositivo.</p>
+      <div class="tools">
+        <button type="button" class="btn btn-light" id="example">Ver un ejemplo</button>
+        <button type="button" class="btn btn-light" id="clear">Limpiar</button>
+      </div>
+    </div>
+
+    <div class="rules">
+      <h2>Pautas básicas para una buena presentación</h2>
+      <div class="rules-grid">
+        <div><b>Una diapositiva por minuto</b>Si tenés 10 minutos, apuntá a unas 10 diapositivas. Ensayá con reloj.</div>
+        <div><b>Una idea por diapositiva</b>Pocas palabras, letra grande (18 pt o más) y no más de 6 líneas.</div>
+        <div><b>El título dice el mensaje</b>En resultados, el título cuenta el hallazgo: «La FEVI se mantuvo normal», no «Resultados 2».</div>
+        <div><b>Gráficos antes que tablas</b>Mostrá solo los datos que vas a comentar, con n, porcentajes y valor de p o IC 95 %.</div>
+        <div><b>No leas la diapositiva</b>La diapositiva acompaña; la explicación la das vos mirando al público.</div>
+        <div><b>Conclusiones que respondan</b>Una conclusión por objetivo, sin agregar resultados nuevos.</div>
+      </div>
+    </div>
+
+    <div class="setup">
+      <label class="f"><span>Nombre del evento <i>· aparece en la franja inferior</i></span><input type="text" data-p="evento" placeholder="Ej.: Jornada de Investigación 2026" maxlength="80"></label>
+      <div class="f"><span>Color de la presentación</span><div class="themes" id="themes"></div></div>
+      <label class="f"><span>Nombre del archivo</span><input type="text" data-p="archivo" placeholder="presentacion" maxlength="60"></label>
+    </div>
+
+    <!-- 1 Portada -->
+    <div class="sec" data-sec="portada">
+      <div class="sec-head"><div class="snum">1</div><h2>Portada</h2></div>
+      <div class="sec-body">
+        <div class="form">
+          <label class="f"><span>Título del trabajo</span><textarea data-p="portada.titulo" rows="2" placeholder="Igual al título del resumen que enviaste"></textarea></label>
+          <div class="row2">
+            <label class="f"><span>Autor/es</span><input type="text" data-p="portada.autores" placeholder="Ej.: Ana Pérez, Juan Gómez"></label>
+            <label class="f"><span>Tutor/es o director/a <i>· opcional</i></span><input type="text" data-p="portada.tutores" placeholder="Ej.: Dra. Laura Díaz"></label>
+          </div>
+          <label class="f"><span>Servicio o cátedra <i>· opcional</i></span><input type="text" data-p="portada.servicio" placeholder="Ej.: Servicio de Clínica Médica"></label>
+          <label class="f"><span>Institución, lugar y fecha <i>· opcional</i></span><input type="text" data-p="portada.lugar" placeholder="Ej.: Hospital Central, Córdoba · noviembre de 2026"></label>
+          <div class="hint"><span><b>Pauta:</b> usá el mismo título del resumen y el orden de autores que pide la jornada. No hace falta poner logos si no los exigen.</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="portada"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 2 Introducción -->
+    <div class="sec" data-sec="intro">
+      <div class="sec-head"><div class="snum">2</div><h2>Introducción</h2><label class="toggle"><input type="checkbox" data-on="intro"> Incluir</label></div>
+      <div class="sec-body">
+        <div class="form">
+          <label class="f"><span>Contexto <i>· una o dos oraciones</i></span><textarea data-p="intro.contexto" rows="2" placeholder="¿Cuál es el problema y por qué importa?"></textarea></label>
+          <div class="f"><span>Tres ideas clave <i>· de lo general a lo particular</i></span>
+            <div class="row3">
+              <div class="mini"><b>Idea 1</b><input type="text" data-p="intro.c.0.t" placeholder="Título corto"><textarea data-p="intro.c.0.d" rows="2" placeholder="Qué se sabe"></textarea></div>
+              <div class="mini"><b>Idea 2</b><input type="text" data-p="intro.c.1.t" placeholder="Título corto"><textarea data-p="intro.c.1.d" rows="2" placeholder="Qué falta"></textarea></div>
+              <div class="mini"><b>Idea 3</b><input type="text" data-p="intro.c.2.t" placeholder="Título corto"><textarea data-p="intro.c.2.d" rows="2" placeholder="Qué aporta tu trabajo"></textarea></div>
+            </div>
+          </div>
+          <div class="row2" style="grid-template-columns:.8fr 2fr">
+            <label class="f"><span>Recuadro final</span><select data-p="intro.hipLabel"><option>Hipótesis</option><option>Pregunta de investigación</option><option>Justificación</option></select></label>
+            <label class="f"><span>Texto del recuadro</span><textarea data-p="intro.hip" rows="2" placeholder="Ej.: ¿El programa mejora el control de la presión arterial?"></textarea></label>
+          </div>
+          <div class="hint"><span><b>Pauta:</b> no repitas el marco teórico. Contá qué se sabe, qué falta saber y terminá en tu pregunta o hipótesis. Citá las fuentes con un número y ponelas en la bibliografía.</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="intro"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 3 Objetivos -->
+    <div class="sec" data-sec="obj">
+      <div class="sec-head"><div class="snum">3</div><h2>Objetivos</h2><label class="toggle"><input type="checkbox" data-on="obj"> Incluir</label></div>
+      <div class="sec-body">
+        <div class="form">
+          <label class="f"><span>Objetivo general</span><textarea data-p="obj.general" rows="3" placeholder="Ej.: Evaluar el efecto de… en… durante…"></textarea></label>
+          <label class="f"><span>Objetivos específicos <i>· uno por línea, hasta 5</i></span><textarea data-p="obj.esp" rows="4" placeholder="Describir…&#10;Comparar…&#10;Estimar…"></textarea></label>
+          <div class="hint"><span><b>Pauta:</b> empezá cada objetivo con un verbo en infinitivo (describir, comparar, estimar, evaluar). El general responde a tu pregunta; los específicos tienen que poder medirse.</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="obj"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 4 Métodos -->
+    <div class="sec" data-sec="met">
+      <div class="sec-head"><div class="snum">4</div><h2>Material y métodos</h2><label class="toggle"><input type="checkbox" data-on="met"> Incluir</label></div>
+      <div class="sec-body">
+        <div class="form">
+          <label class="f"><span>Diseño y población <i>· una idea por línea</i></span><textarea data-p="met.diseno" rows="3" placeholder="Estudio de cohorte prospectivo, enero a junio de 2026.&#10;Adultos con… atendidos en…&#10;Exclusión: …"></textarea></label>
+          <label class="f"><span>Variables y mediciones <i>· una por línea</i></span><textarea data-p="met.vars" rows="3" placeholder="Variable principal: … medida con …&#10;Otras variables: …"></textarea></label>
+          <label class="f"><span>Análisis estadístico y aspectos éticos <i>· una por línea</i></span><textarea data-p="met.analisis" rows="2" placeholder="Prueba t o Mann-Whitney; nivel de significación 0,05.&#10;Aprobado por el Comité de Ética…"></textarea></label>
+          <div class="f"><span>Etapas o momentos del estudio <i>· opcional</i></span>
+            <div class="row3">
+              <div class="mini"><b>Etapa 1</b><input type="text" data-p="met.etapas.0.t" placeholder="Ej.: T0"><input type="text" data-p="met.etapas.0.d" placeholder="Basal"></div>
+              <div class="mini"><b>Etapa 2</b><input type="text" data-p="met.etapas.1.t" placeholder="Ej.: T1"><input type="text" data-p="met.etapas.1.d" placeholder="A los 3 meses"></div>
+              <div class="mini"><b>Etapa 3</b><input type="text" data-p="met.etapas.2.t" placeholder="Ej.: T2"><input type="text" data-p="met.etapas.2.d" placeholder="A los 6 meses"></div>
+            </div>
+          </div>
+          <div class="hint"><span><b>Pauta:</b> que se entienda qué hiciste, con quiénes, cómo mediste y cómo analizaste. Mencioná la aprobación del comité de ética y el consentimiento informado.</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="met"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 5 Resultados -->
+    <div class="sec" data-sec="res">
+      <div class="sec-head"><div class="snum">5</div><h2>Resultados <small id="res-count"></small></h2></div>
+      <div class="sec-body" style="grid-template-columns:1fr">
+        <div class="hint"><span><b>Pauta:</b> empezá describiendo la población (n, edad, sexo) y después una diapositiva por hallazgo. El título de cada una es el mensaje que querés que recuerden.</span></div>
+        <div id="res-list"></div>
+        <button type="button" class="add" id="res-add">+ Agregar diapositiva de resultados</button>
+      </div>
+    </div>
+
+    <!-- 6 Conclusiones -->
+    <div class="sec" data-sec="conc">
+      <div class="sec-head"><div class="snum">6</div><h2>Conclusiones</h2><label class="toggle"><input type="checkbox" data-on="conc"> Incluir</label></div>
+      <div class="sec-body">
+        <div class="form">
+          <div class="f"><span>Conclusiones <i>· frase principal y detalle, hasta 4</i></span>
+            <div class="row4">
+              <div class="mini"><b>Conclusión 1</b><input type="text" data-p="conc.items.0.t" placeholder="Frase principal"><textarea data-p="conc.items.0.d" rows="2" placeholder="Detalle"></textarea></div>
+              <div class="mini"><b>Conclusión 2</b><input type="text" data-p="conc.items.1.t" placeholder="Frase principal"><textarea data-p="conc.items.1.d" rows="2" placeholder="Detalle"></textarea></div>
+              <div class="mini"><b>Conclusión 3</b><input type="text" data-p="conc.items.2.t" placeholder="Frase principal"><textarea data-p="conc.items.2.d" rows="2" placeholder="Detalle"></textarea></div>
+              <div class="mini"><b>Conclusión 4</b><input type="text" data-p="conc.items.3.t" placeholder="Frase principal"><textarea data-p="conc.items.3.d" rows="2" placeholder="Detalle"></textarea></div>
+            </div>
+          </div>
+          <label class="f"><span>Limitaciones <i>· opcional</i></span><textarea data-p="conc.lim" rows="2" placeholder="Ej.: muestra pequeña, un solo centro, seguimiento corto…"></textarea></label>
+          <div class="hint"><span><b>Pauta:</b> respondé cada objetivo en el mismo orden. No agregues datos nuevos ni generalices más allá de tu población. Reconocer las limitaciones suma credibilidad.</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="conc"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 7 Bibliografía -->
+    <div class="sec" data-sec="bib">
+      <div class="sec-head"><div class="snum">7</div><h2>Bibliografía <small>opcional</small></h2><label class="toggle"><input type="checkbox" data-on="bib"> Incluir</label></div>
+      <div class="sec-body">
+        <div class="form">
+          <label class="f"><span>Referencias <i>· una por línea, en el orden en que las citaste</i></span><textarea data-p="bib.refs" rows="5" placeholder="Apellido A, Apellido B. Título del artículo. Revista. 2024;12(3):45-52."></textarea></label>
+          <div class="hint"><span><b>Pauta:</b> con 3 a 6 referencias clave alcanza. Usá el estilo que pida la jornada (Vancouver es el más habitual en salud).</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="bib"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 8 Cierre -->
+    <div class="sec" data-sec="fin">
+      <div class="sec-head"><div class="snum">8</div><h2>Cierre <small>opcional</small></h2><label class="toggle"><input type="checkbox" data-on="fin"> Incluir</label></div>
+      <div class="sec-body">
+        <div class="form">
+          <label class="f"><span>Mensaje</span><input type="text" data-p="fin.texto" placeholder="¡Muchas gracias!"></label>
+          <label class="f"><span>Contacto <i>· opcional, una línea por dato</i></span><textarea data-p="fin.contacto" rows="2" placeholder="Tu email o red profesional"></textarea></label>
+          <div class="hint"><span><b>Pauta:</b> dejá esta diapositiva en pantalla durante las preguntas del jurado.</span></div>
+        </div>
+        <div class="pvcol"><div class="stick"><div data-pv="fin"></div></div></div>
+      </div>
+    </div>
+
+    <div class="summary" aria-live="polite">
+      <span class="eyebrow">Tu presentación</span>
+      <div class="counts" id="counts"></div>
+      <ul class="checks" id="checks"></ul>
+      <div class="thumbs" id="thumbs"></div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="pptx">Descargar PowerPoint (.pptx)</button>
+        <span class="note">Se abre en PowerPoint, Google Slides o Keynote para terminar de editarla.</span>
+      </div>
+    </div>
+
+    <div class="cta">
+      <div>
+        <h2>¿Querés que revise tu presentación antes de la jornada?</h2>
+        <p>Te ayudo a ordenar el mensaje, elegir los gráficos y preparar las preguntas del jurado.</p>
+      </div>
+      <a class="btn btn-primary" id="wa" href="https://wa.me/5493515288994" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Julián Rosonovich · Epidemiología y Metodología de la Investigación en Salud</span>
+    <a href="https://www.instagram.com/julianrosonovich.epi/" target="_blank" rel="noopener">@julianrosonovich.epi</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+  $('#y').textContent = new Date().getFullYear();
+
+  /* ---------- Datos ---------- */
+  const THEMES = {
+    azul:   {name:'Azul',            acc:'367FC2', dark:'1F4E79', soft:'EAF2FA'},
+    teal:   {name:'Verde azulado',   acc:'12888C', dark:'0E2D51', soft:'E9F5F5'},
+    bordo:  {name:'Bordó',           acc:'8E2C48', dark:'4A1626', soft:'F7ECEF'},
+    grafito:{name:'Grafito',         acc:'3D4A5C', dark:'1E2A36', soft:'EEF1F4'}
+  };
+  const INK = '333333', GREY = '666666', PH = 'A3ADB8';
+  const pair = () => ({t:'', d:''});
+  const RES = () => ({titulo:'', datos:[{v:'',d:''},{v:'',d:''},{v:'',d:''},{v:'',d:''}], detalle:'', fig:true, img:null, iw:0, ih:0});
+  const EMPTY = () => ({
+    evento:'', tema:'azul', archivo:'', duracion:'10',
+    portada:{titulo:'', autores:'', tutores:'', servicio:'', lugar:''},
+    intro:{on:true, contexto:'', c:[pair(),pair(),pair()], hipLabel:'Hipótesis', hip:''},
+    obj:{on:true, general:'', esp:''},
+    met:{on:true, diseno:'', vars:'', analisis:'', etapas:[pair(),pair(),pair()]},
+    res:[RES(), RES()],
+    conc:{on:true, items:[pair(),pair(),pair(),pair()], lim:''},
+    bib:{on:false, refs:''},
+    fin:{on:true, texto:'', contacto:''}
+  });
+  const EXAMPLE = {
+    evento:'Jornada de Investigación 2026', tema:'azul', archivo:'presentacion_ejemplo', duracion:'10',
+    portada:{titulo:'Efecto de un programa de seguimiento telefónico en el control de la hipertensión arterial en atención primaria', autores:'Ana Pérez, Juan Gómez', tutores:'Dra. Laura Díaz', servicio:'Servicio de Clínica Médica', lugar:'Centro de Salud de ejemplo · Córdoba, 2026'},
+    intro:{on:true, contexto:'La hipertensión arterial es el principal factor de riesgo cardiovascular y menos de la mitad de las personas tratadas logra controlarla.',
+      c:[{t:'Baja adherencia', d:'El abandono del tratamiento es la causa más frecuente de mal control.'},{t:'Seguimiento remoto', d:'Los llamados periódicos mejoran la adherencia en otras enfermedades crónicas.'},{t:'Vacío local', d:'No hay datos de su efecto en centros de atención primaria de nuestra región.'}],
+      hipLabel:'Hipótesis', hip:'El seguimiento telefónico mensual aumenta la proporción de pacientes con presión arterial controlada a los 6 meses.'},
+    obj:{on:true, general:'Evaluar el efecto de un programa de seguimiento telefónico mensual en el control de la presión arterial de adultos hipertensos en atención primaria.',
+      esp:'Comparar la proporción de pacientes con presión arterial controlada a los 6 meses entre ambos grupos.\nDescribir la adherencia al tratamiento en cada grupo.\nIdentificar los factores asociados al mal control.'},
+    met:{on:true, diseno:'Ensayo controlado no aleatorizado, enero a junio de 2026.\nAdultos de 40 a 65 años con hipertensión en tratamiento.\nExclusión: embarazo, enfermedad renal crónica avanzada.',
+      vars:'Presión arterial controlada: < 140/90 mmHg (promedio de 2 tomas).\nAdherencia: cuestionario de Morisky-Green.\nCovariables: edad, sexo, IMC, número de fármacos.',
+      analisis:'Chi cuadrado y regresión logística; significación p < 0,05.\nAprobado por el Comité de Ética; consentimiento informado.',
+      etapas:[{t:'T0', d:'Basal'},{t:'T1', d:'A los 3 meses'},{t:'T2', d:'A los 6 meses'}]},
+    res:[
+      {titulo:'Se incluyeron 120 pacientes, con grupos comparables al inicio', datos:[{v:'120',d:'pacientes incluidos (60 por grupo)'},{v:'54,2',d:'años de edad media (± 7,1)'},{v:'58 %',d:'mujeres'},{v:'2,1',d:'fármacos promedio por paciente'}], detalle:'Sin diferencias basales en edad, sexo ni presión arterial (p > 0,30).\nPérdidas en el seguimiento: 6 pacientes (5 %).', fig:true, img:null, iw:0, ih:0},
+      {titulo:'El seguimiento telefónico casi duplicó el control de la presión arterial', datos:[{v:'68 %',d:'controlados con seguimiento telefónico'},{v:'37 %',d:'controlados con atención habitual'},{v:'p < 0,01',d:'diferencia entre grupos'},{v:'OR 3,4',d:'IC 95 %: 1,6–7,2'}], detalle:'La adherencia fue mayor en el grupo intervenido (72 % vs 45 %).', fig:true, img:null, iw:0, ih:0}
+    ],
+    conc:{on:true, items:[{t:'El seguimiento telefónico mejoró el control', d:'de la presión arterial a los 6 meses.'},{t:'La adherencia fue mayor en el grupo intervenido', d:'y explicó parte del efecto.'},{t:'Es una estrategia de bajo costo', d:'aplicable en atención primaria.'},{t:'',d:''}], lim:'diseño no aleatorizado, un solo centro y seguimiento de 6 meses.'},
+    bib:{on:false, refs:''},
+    fin:{on:true, texto:'¡Muchas gracias!', contacto:'Ejemplo ficticio con fines didácticos'}
+  };
+
+  const store = {
+    get(){ try { return JSON.parse(localStorage.getItem('pres-v1')||'null'); } catch(e){ return null; } },
+    set(v){ try { localStorage.setItem('pres-v1', JSON.stringify(v)); } catch(e){ try { const c = JSON.parse(JSON.stringify(v)); c.res.forEach(r => r.img = null); localStorage.setItem('pres-v1', JSON.stringify(c)); } catch(e2){} } }
+  };
+  function merge(base, saved){ if (!saved || typeof saved !== 'object') return base; for (const k in base){ if (!(k in saved)) continue; const b = base[k], s = saved[k]; if (Array.isArray(b)) base[k] = Array.isArray(s) ? (k === 'res' ? s.map(x => merge(RES(), x)) : b.map((x,i) => typeof x === 'object' ? merge(x, s[i]) : (s[i] ?? x))) : b; else if (b && typeof b === 'object') base[k] = merge(b, s); else base[k] = s; } return base; }
+  let data = merge(EMPTY(), store.get());
+  if (!data.res.length) data.res.push(RES());
+
+  const getP = (o, p) => p.split('.').reduce((a,k) => a == null ? a : a[k], o);
+  const setP = (o, p, v) => { const ks = p.split('.'); const last = ks.pop(); ks.reduce((a,k) => a[k], o)[last] = v; };
+  const lines = s => String(s||'').split('\n').map(x => x.trim()).filter(Boolean);
+  const esc = s => String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  /* ---------- Motor de diapositivas (pulgadas, 13,333 × 7,5) ---------- */
+  const SW = 13.333, SH = 7.5;
+  // Párrafo: {t, s (pt), b, c, bu, ph, r:[{t,b,c}]}
+  const P = (t, s, o) => Object.assign({t:String(t||''), s}, o||{});
+  const ph = (v, hint, s, o) => v && String(v).trim() ? P(String(v).trim(), s, o) : P('['+hint+']', s, Object.assign({}, o||{}, {ph:true, b:false}));
+  function measure(paras, w, k){
+    let h = 0;
+    paras.forEach((p, i) => {
+      const s = p.s * k, txt = p.r ? p.r.map(r => r.t).join('') : p.t;
+      const ww = w - (p.bu ? 0.24 : 0);
+      const cpl = Math.max(6, Math.floor(ww * 72 / (s * (p.b ? 0.56 : 0.52))));
+      const n = txt.split('\n').reduce((a, l) => a + Math.max(1, Math.ceil(l.length / cpl)), 0);
+      h += n * s * 1.2 / 72 + (i < paras.length - 1 ? s * 0.35 / 72 : 0);
+    });
+    return h;
+  }
+  function fit(el){
+    const ins = el.inset ?? 0.1;
+    for (let k = 1; k >= 0.5; k -= 0.04) if (measure(el.paras, el.w - 2*ins, k) <= el.h - 2*ins*0.7) return k;
+    return 0.5;
+  }
+
+  function build(th){
+    const T = THEMES[th] || THEMES.azul;
+    const slides = [];
+    function slide(id, label){ const s = {id, label, els:[]}; slides.push(s); return s; }
+    const add = (s, el) => { if (el.k === 'text') { el.paras = el.paras.filter(p => (p.r ? p.r.map(r=>r.t).join('') : p.t)); if (!el.paras.length) return; el.fitK = fit(el); } s.els.push(el); };
+    const footer = s => {
+      add(s, {k:'rect', x:0, y:6.79, w:SW, h:0.71, fill:T.acc});
+      add(s, {k:'text', x:0.5, y:6.79, w:SW-1, h:0.71, inset:0.05, valign:'middle', align:'right', paras:[data.evento.trim() ? P(data.evento.trim(), 16, {b:true, c:'FFFFFF'}) : P('[Nombre del evento]', 16, {it:true, c:'DCE6F0'})]});
+    };
+    const title = (s, t, hint, h) => add(s, {k:'text', x:0.55, y:0.3, w:12.23, h:h||0.85, inset:0.05, valign:'middle', paras:[ph(t, hint, 28, {b:true, c:T.acc})]});
+    const card = (x,y,w,h,paras,o) => Object.assign({k:'text', x,y,w,h, fill:T.soft, radius:0.12, inset:0.18, valign:'top', paras}, o||{});
+    const bullets = (str, hint, s) => { const ls = lines(str); return ls.length ? ls.map(l => P(l, s, {bu:true, c:INK})) : [P('['+hint+']', s, {ph:true, bu:true})]; };
+    const filled = arr => arr.filter(x => (x.t||'').trim() || (x.d||'').trim() || (x.v||'').trim());
+
+    // 1. Portada
+    { const s = slide('portada', 'Portada'), p = data.portada;
+      add(s, {k:'rect', x:0, y:0, w:SW, h:0.14, fill:T.acc});
+      add(s, {k:'text', x:1.0, y:0.9, w:SW-2, h:2.75, inset:0.05, valign:'bottom', align:'center', paras:[ph(p.titulo, 'Título del trabajo', 34, {b:true, c:T.acc})]});
+      add(s, {k:'rect', x:SW/2-0.6, y:3.86, w:1.2, h:0.05, fill:T.acc});
+      const multi = v => /,|;| y /.test(v);
+      const a = p.autores.trim(), tu = p.tutores.trim();
+      const paras = [];
+      paras.push(a ? P('', 18, {r:[{t:(multi(a)?'Autores: ':'Autor/a: '), b:true, c:T.dark},{t:a, c:INK}]}) : P('[Autor/es]', 18, {ph:true}));
+      if (tu) paras.push(P('', 17, {r:[{t:(multi(tu)?'Tutores: ':'Tutor/a: '), b:true, c:T.dark},{t:tu, c:INK}]}));
+      if (p.servicio.trim()) paras.push(P(p.servicio.trim(), 17, {c:T.acc}));
+      paras.push(ph(p.lugar, 'Institución, lugar y fecha', 14, {c:GREY}));
+      add(s, {k:'text', x:1.0, y:4.05, w:SW-2, h:2.5, inset:0.05, valign:'top', align:'center', paras});
+      footer(s);
+    }
+    // 2. Introducción
+    if (data.intro.on) { const s = slide('intro', 'Introducción'), it = data.intro;
+      title(s, 'Introducción');
+      const cs = filled(it.c), showC = cs.length ? cs : [{t:'',d:''},{t:'',d:''},{t:'',d:''}];
+      let top = 1.2;
+      add(s, {k:'text', x:0.55, y:top, w:12.23, h:0.9, inset:0.05, valign:'top', paras:[ph(it.contexto, 'Contexto: el problema y por qué importa, en una o dos oraciones', 16, {c:INK})]});
+      top += 1.05;
+      const hipH = 1.15, hipY = 6.4 - hipH, cBottom = hipY - 0.25;
+      const n = showC.length, gap = 0.45, cw = (12.13 - gap*(n-1)) / n, ch = Math.min(cBottom - top, 2.4);
+      showC.forEach((c, i) => {
+        const x = 0.6 + i*(cw+gap);
+        add(s, card(x, top, cw, ch, [P(String(i+1), 22, {b:true, c:T.acc}), ph(c.t, 'Idea '+(i+1), 17, {b:true, c:T.dark}), ph(c.d, ['Qué se sabe','Qué falta saber','Qué aporta este trabajo'][i] || 'Detalle', 14.5, {c:INK})]));
+        if (i < n-1) add(s, {k:'arrow', x:x+cw+(gap-0.22)/2, y:top+ch/2-0.15, w:0.22, h:0.3, fill:T.acc});
+      });
+      add(s, {k:'text', x:0.6, y:top+ch+0.35, w:12.13, h:hipH, fill:'FFFFFF', line:T.acc, radius:0.1, inset:0.2, valign:'middle',
+        paras:[it.hip.trim() ? P('', 15, {r:[{t:it.hipLabel+'   ', b:true, c:T.acc},{t:it.hip.trim(), c:INK}]}) : P('', 15, {r:[{t:it.hipLabel+'   ', b:true, c:T.acc},{t:'[Escribí aquí tu '+it.hipLabel.toLowerCase()+']', c:PH}]})]});
+      footer(s);
+    }
+    // 3. Objetivos
+    if (data.obj.on) { const s = slide('obj', 'Objetivos'), o = data.obj;
+      title(s, 'Objetivos');
+      let esp = lines(o.esp).slice(0, 5); const phEsp = !esp.length; if (phEsp) esp = ['Objetivo específico 1','Objetivo específico 2','Objetivo específico 3'];
+      add(s, {k:'text', x:0.6, y:1.3, w:4.6, h:4.95, fill:T.acc, radius:0.15, inset:0.3, valign:'middle', paras:[P('Objetivo general', 19, {b:true, c:'FFFFFF'}), o.general.trim() ? P(o.general.trim(), 16, {c:'FFFFFF'}) : P('[Verbo en infinitivo + qué + en quiénes + dónde y cuándo]', 16, {c:'DCE6F0'})]});
+      add(s, {k:'text', x:5.55, y:1.22, w:7.2, h:0.5, inset:0.05, valign:'middle', paras:[P('Objetivos específicos', 17, {b:true, c:T.dark})]});
+      const rowH = Math.min(0.98, 4.5 / esp.length);
+      esp.forEach((e, i) => {
+        const y = 1.8 + i*rowH;
+        add(s, {k:'text', x:5.55, y:y+(rowH-0.5)/2, w:0.5, h:0.5, fill:T.soft, shape:'ellipse', inset:0, valign:'middle', align:'center', paras:[P(String(i+1), 15, {b:true, c:T.acc})]});
+        add(s, {k:'text', x:6.25, y, w:6.5, h:rowH, inset:0.05, valign:'middle', paras:[phEsp ? P('['+e+']', 15, {ph:true}) : P(e, 15, {c:INK})]});
+      });
+      footer(s);
+    }
+    // 4. Métodos
+    if (data.met.on) { const s = slide('met', 'Material y métodos'), m = data.met;
+      title(s, 'Material y métodos');
+      const et = filled(m.etapas);
+      const L = {x:0.6, w:5.65}, R = {x:6.6, w:6.13};
+      add(s, card(L.x, 1.3, L.w, et.length ? 2.3 : 4.95, [P('Diseño y población', 15, {b:true, c:T.dark}), ...bullets(m.diseno, 'Tipo de estudio, período, población y criterios', 14)]));
+      if (et.length) {
+        add(s, {k:'text', x:L.x, y:3.78, w:L.w, h:0.42, inset:0.03, valign:'middle', paras:[P('Etapas del estudio', 15, {b:true, c:T.dark})]});
+        const gap = 0.3, bw = (L.w - gap*(et.length-1)) / et.length;
+        et.forEach((e, i) => {
+          const x = L.x + i*(bw+gap);
+          add(s, {k:'text', x, y:4.3, w:bw, h:1.95, fill: i%2 ? T.dark : T.acc, radius:0.12, inset:0.12, valign:'middle', align:'center', paras:[P(e.t||'', 20, {b:true, c:'FFFFFF'}), P(e.d||'', 12, {c:'FFFFFF'})]});
+          if (i < et.length-1) add(s, {k:'arrow', x:x+bw+0.05, y:5.12, w:0.2, h:0.3, fill:'B7C2CD'});
+        });
+      }
+      add(s, card(R.x, 1.3, R.w, 2.9, [P('Variables y mediciones', 15, {b:true, c:T.dark}), ...bullets(m.vars, 'Variable principal, otras variables e instrumentos', 14)]));
+      add(s, card(R.x, 4.4, R.w, 1.85, [P('Análisis y aspectos éticos', 15, {b:true, c:T.dark}), ...bullets(m.analisis, 'Pruebas estadísticas y aprobación del comité de ética', 14)]));
+      footer(s);
+    }
+    // 5. Resultados
+    data.res.forEach((r, ri) => {
+      const s = slide('res:'+ri, 'Resultados '+(ri+1));
+      title(s, r.titulo, ri === 0 ? 'Resultados: describí tu población' : 'El título es el mensaje: qué encontraste', 0.95);
+      let ds = filled(r.datos).slice(0, 4); const phD = !ds.length; if (phD) ds = [{v:'',d:''},{v:'',d:''},{v:'',d:''},{v:'',d:''}];
+      const dcard = (x,y,w,h,d) => card(x,y,w,h,[phD ? P('[Dato]', 24, {ph:true}) : P(d.v||'', 26, {b:true, c:T.acc}), phD ? P('[qué representa]', 12, {ph:true}) : P(d.d||'', 13, {c:INK})], {valign:'middle'});
+      const det = bullets(r.detalle, 'Detalle o comparación clave (n, %, p o IC 95 %)', 14);
+      if (r.fig) {
+        const F = {x:0.6, y:1.4, w:6.7, h:4.9};
+        if (r.img) {
+          const ar = r.iw && r.ih ? r.iw / r.ih : 1.4; let w = F.w, h = w / ar; if (h > F.h) { h = F.h; w = h * ar; }
+          add(s, {k:'image', x:F.x+(F.w-w)/2, y:F.y+(F.h-h)/2, w, h, src:r.img});
+        } else add(s, {k:'text', x:F.x, y:F.y, w:F.w, h:F.h, fill:'F7F9FB', line:'B7C2CD', dash:true, radius:0.1, inset:0.2, valign:'middle', align:'center', paras:[P('[Insertá aquí tu gráfico o tabla]', 15, {ph:true})]});
+        const X = 7.6, W = 5.13, dw = (W-0.2)/2, dh = 1.5, rows = Math.ceil(ds.length/2);
+        ds.forEach((d, i) => add(s, dcard(X + (i%2)*(dw+0.2), 1.4 + Math.floor(i/2)*(dh+0.2), dw, dh, d)));
+        const dy = 1.4 + rows*(dh+0.2);
+        if (6.3 - dy >= 0.7) add(s, card(X, dy, W, 6.3-dy, det));
+      } else {
+        const c = ds.length, dw = (12.13 - 0.2*(c-1)) / c;
+        ds.forEach((d, i) => add(s, dcard(0.6 + i*(dw+0.2), 1.4, dw, 1.6, d)));
+        add(s, card(0.6, 3.25, 12.13, 3.05, det));
+      }
+      footer(s);
+    });
+    // 6. Conclusiones
+    if (data.conc.on) { const s = slide('conc', 'Conclusiones'), c = data.conc;
+      title(s, 'Conclusiones');
+      let it = filled(c.items); const phC = !it.length; if (phC) it = [{t:'',d:''},{t:'',d:''},{t:'',d:''},{t:'',d:''}];
+      const n = it.length, cols = n === 1 ? 1 : 2, rows = Math.ceil(n/cols);
+      const bottom = c.lim.trim() ? 5.25 : 6.3, gap = 0.25, chh = Math.min(1.9, (bottom - 1.3 - gap*(rows-1)) / rows), cww = (12.13 - gap*(cols-1)) / cols;
+      it.forEach((x, i) => {
+        const full = cols === 2 && n % 2 === 1 && i === n-1;
+        add(s, card(0.6 + (i%cols)*(cww+gap), 1.3 + Math.floor(i/cols)*(chh+gap), full ? 12.13 : cww, chh,
+          [phC ? P('[Conclusión '+(i+1)+': respondé un objetivo]', 17, {ph:true}) : P(x.t||'', 19, {b:true, c:T.dark}), phC ? P('[detalle]', 13.5, {ph:true}) : P(x.d||'', 15, {c:INK})], {valign:'middle', inset:0.22}));
+      });
+      if (c.lim.trim()) add(s, {k:'text', x:0.6, y:5.45, w:12.13, h:0.95, inset:0.05, valign:'top', paras:[P('', 13, {r:[{t:'Limitaciones: ', b:true, c:T.dark},{t:c.lim.trim(), c:GREY}]})]});
+      footer(s);
+    }
+    // 7. Bibliografía
+    if (data.bib.on) { const s = slide('bib', 'Bibliografía');
+      title(s, 'Bibliografía');
+      const rs = lines(data.bib.refs);
+      add(s, {k:'text', x:0.6, y:1.3, w:12.13, h:4.95, inset:0.05, valign:'top', paras: rs.length ? rs.map((r,i) => P((i+1)+'. '+r, 14, {c:INK})) : [P('[1. Referencia en estilo Vancouver]', 14, {ph:true}), P('[2. …]', 14, {ph:true})]});
+      footer(s);
+    }
+    // 8. Cierre
+    if (data.fin.on) { const s = slide('fin', 'Cierre');
+      add(s, {k:'rect', x:0, y:0, w:SW, h:0.14, fill:T.acc});
+      add(s, {k:'text', x:1, y:1.9, w:SW-2, h:1.7, inset:0.05, valign:'bottom', align:'center', paras:[P(data.fin.texto.trim() || '¡Muchas gracias!', 44, {b:true, c:T.acc})]});
+      add(s, {k:'rect', x:SW/2-0.6, y:3.86, w:1.2, h:0.05, fill:T.acc});
+      const ct = lines(data.fin.contacto);
+      if (ct.length) add(s, {k:'text', x:1, y:4.1, w:SW-2, h:1.6, inset:0.05, valign:'top', align:'center', paras:ct.map(l => P(l, 18, {c:GREY}))});
+      footer(s);
+    }
+    return slides;
+  }
+
+  /* ---------- Vista previa HTML ---------- */
+  const pct = (v, tot) => (v / tot * 100).toFixed(3) + '%';
+  const cq = pt => (pt / (SW * 72) * 100).toFixed(4) + 'cqw';
+  function renderSlide(sl){
+    const out = sl.els.map(el => {
+      const pos = 'left:'+pct(el.x,SW)+';top:'+pct(el.y,SH)+';width:'+pct(el.w,SW)+';height:'+pct(el.h,SH)+';';
+      if (el.k === 'image') return '<div class="e" style="'+pos+'"><img src="'+el.src+'" alt=""></div>';
+      if (el.k === 'arrow') return '<div class="e" style="'+pos+'background:#'+el.fill+';clip-path:polygon(0 25%,55% 25%,55% 0,100% 50%,55% 100%,55% 75%,0 75%)"></div>';
+      let st = pos;
+      if (el.fill) st += 'background:#'+el.fill+';';
+      if (el.line) st += 'border:'+cq(el.dash?1.2:1.5)+' '+(el.dash?'dashed':'solid')+' #'+el.line+';';
+      if (el.shape === 'ellipse') st += 'border-radius:50%;'; else if (el.radius) st += 'border-radius:'+cq(el.radius*72)+';';
+      if (el.k === 'rect') return '<div class="e" style="'+st+'"></div>';
+      const k = el.fitK || 1, ins = el.inset ?? 0.1;
+      st += 'padding:'+cq(ins*72*0.7)+' '+cq(ins*72)+';justify-content:'+({top:'flex-start',middle:'center',bottom:'flex-end'}[el.valign||'top'])+';text-align:'+(el.align||'left')+';';
+      const ps = el.paras.map((p, i) => {
+        const s = p.s * k, last = i === el.paras.length-1;
+        const pst = 'font-size:'+cq(s)+';color:#'+(p.ph ? PH : (p.c||INK))+';font-weight:'+(p.b?700:400)+';'+(p.ph||p.it?'font-style:italic;':'')+(last?'':'margin-bottom:'+cq(s*0.35)+';');
+        const inner = p.r ? p.r.map(r => '<span style="'+(r.b?'font-weight:700;':'')+(r.c?'color:#'+r.c+';':'')+'">'+esc(r.t)+'</span>').join('') : esc(p.t);
+        return '<p class="'+(p.bu?'bu':'')+'" style="'+pst+'">'+inner+'</p>';
+      }).join('');
+      return '<div class="e" style="'+st+'">'+ps+'</div>';
+    }).join('');
+    return '<div class="slide" role="img" aria-label="Vista previa: '+esc(sl.label)+'">'+out+'</div>';
+  }
+
+  /* ---------- Formulario ---------- */
+  function themesUI(){
+    $('#themes').innerHTML = Object.entries(THEMES).map(([k,t]) => '<button type="button" data-th="'+k+'" aria-pressed="'+(data.tema===k)+'"><i style="background:#'+t.acc+'"></i>'+t.name+'</button>').join('');
+  }
+  function resUI(){
+    $('#res-list').innerHTML = data.res.map((r, i) =>
+      '<div class="res-item" data-ri="'+i+'">'+
+        '<div class="res-top"><b>Diapositiva de resultados '+(i+1)+'</b>'+(data.res.length > 1 ? '<button type="button" class="del" data-rdel="'+i+'">Quitar</button>' : '')+'</div>'+
+        '<div class="res-grid"><div class="form">'+
+          '<label class="f"><span>Título = mensaje principal</span><textarea data-r="titulo" rows="2" placeholder="'+(i===0?'Ej.: Se incluyeron 120 pacientes, con grupos comparables':'Ej.: El seguimiento casi duplicó el control')+'">'+esc(r.titulo)+'</textarea></label>'+
+          '<div class="f"><span>Datos destacados <i>· número y qué representa, hasta 4</i></span><div class="row4">'+
+            r.datos.map((d, j) => '<div class="mini"><input type="text" data-d="'+j+'.v" value="'+esc(d.v)+'" placeholder="Ej.: 68 %"><input type="text" data-d="'+j+'.d" value="'+esc(d.d)+'" placeholder="qué es"></div>').join('')+
+          '</div></div>'+
+          '<label class="f"><span>Detalle <i>· una línea por idea</i></span><textarea data-r="detalle" rows="2" placeholder="Comparación clave, valor de p o IC 95 %">'+esc(r.detalle)+'</textarea></label>'+
+          '<div class="figrow"><label class="toggle"><input type="checkbox" data-r="fig"'+(r.fig?' checked':'')+'> Espacio para gráfico o tabla</label>'+
+            (r.fig ? '<label class="up">'+(r.img?'Cambiar imagen':'Subir imagen')+'<input type="file" accept="image/png,image/jpeg,image/webp" data-up="'+i+'"></label>'+(r.img?'<button type="button" class="del" data-rimg="'+i+'">Quitar imagen</button>':'<span>opcional</span>') : '')+
+          '</div>'+
+        '</div><div class="pvcol"><div class="stick"><div data-pv="res:'+i+'"></div></div></div></div>'+
+      '</div>').join('');
+    $('#res-count').textContent = data.res.length + (data.res.length === 1 ? ' diapositiva' : ' diapositivas');
+    $('#res-add').disabled = data.res.length >= 6;
+    autosize();
+  }
+  function fillForm(){
+    $$('[data-p]').forEach(el => { const v = getP(data, el.dataset.p); el.value = v == null ? '' : v; });
+    $$('[data-on]').forEach(el => { el.checked = !!data[el.dataset.on].on; el.closest('.sec').classList.toggle('off', !el.checked); });
+    themesUI(); resUI(); autosize();
+  }
+  function autosize(){ $$('textarea').forEach(ta => { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 2 + 'px'; }); }
+
+  let slides = [];
+  function refresh(){
+    slides = build(data.tema);
+    const by = Object.fromEntries(slides.map(s => [s.id, s]));
+    $$('[data-pv]').forEach(el => { const s = by[el.dataset.pv]; el.innerHTML = s ? renderSlide(s) : ''; });
+    $('#thumbs').innerHTML = slides.map(renderSlide).join('');
+    summary();
+    store.set(data);
+  }
+
+  function summary(){
+    const n = slides.length, dur = +data.duracion;
+    $('#counts').innerHTML = '<span><b>'+n+'</b> diapositivas</span><span>Tiempo de exposición: <select id="dur" aria-label="Tiempo de exposición">'+[5,7,10,12,15,20].map(m => '<option value="'+m+'"'+(m===dur?' selected':'')+'>'+m+' minutos</option>').join('')+'</select></span>';
+    const p = data.portada;
+    const verb = s => /^(\S+?)(ar|er|ir)\b/i.test(s.trim());
+    const esp = lines(data.obj.esp);
+    const dense = slides.filter(s => s.els.some(e => e.k === 'text' && e.fitK && e.fitK < 0.76)).map(s => s.label);
+    const resT = data.res.map(r => r.titulo.trim());
+    const items = [
+      [p.titulo.trim() && p.autores.trim(), p.titulo.trim() && p.autores.trim() ? 'La portada tiene título y autores.' : 'Completá el título y los autores en la portada.'],
+      [n <= dur + 2, n <= dur + 2 ? 'La cantidad de diapositivas va bien para '+dur+' minutos.' : 'Tenés '+n+' diapositivas para '+dur+' minutos: calculá alrededor de una por minuto.'],
+      [!data.obj.on || (data.obj.general.trim() && verb(data.obj.general) && esp.every(verb)), 'Los objetivos empiezan con un verbo en infinitivo (describir, comparar, evaluar…).'],
+      [resT.every(t => t.length > 20 && !/^resultados?\s*\d*$/i.test(t)), 'Cada título de resultados cuenta el hallazgo, no solo dice «Resultados».'],
+      [!dense.length, dense.length ? 'Mucho texto en: '+dense.join(', ')+'. Resumí para que se lea desde el fondo de la sala.' : 'El texto entra con letra legible en todas las diapositivas.'],
+      [!data.conc.on || filled2(data.conc.items) >= Math.min(esp.length || 1, 4), 'Hay una conclusión por cada objetivo específico.']
+    ];
+    $('#checks').innerHTML = items.map(([ok, t]) => '<li'+(ok?' class="ok"':'')+'>'+t+'</li>').join('');
+    const msg = 'Hola Julián, armé mi presentación con tu plantilla'+(p.titulo.trim() ? ' («'+p.titulo.trim().slice(0,90)+'»)' : '')+' y me gustaría que la revises.';
+    $('#wa').href = 'https://wa.me/5493515288994?text=' + encodeURIComponent(msg);
+  }
+  const filled2 = arr => arr.filter(x => (x.t||'').trim()).length;
+
+  /* ---------- Eventos ---------- */
+  document.addEventListener('input', e => {
+    const el = e.target;
+    if (el.dataset.p) { setP(data, el.dataset.p, el.value); if (el.tagName === 'TEXTAREA') autosize(); refresh(); return; }
+    const item = el.closest('.res-item'); if (!item) return;
+    const r = data.res[+item.dataset.ri];
+    if (el.dataset.r && el.type !== 'checkbox') { r[el.dataset.r] = el.value; if (el.tagName === 'TEXTAREA') autosize(); refresh(); }
+    else if (el.dataset.d) { const [j, k] = el.dataset.d.split('.'); r.datos[+j][k] = el.value; refresh(); }
+  });
+  document.addEventListener('change', e => {
+    const el = e.target;
+    if (el.id === 'dur') { data.duracion = el.value; refresh(); return; }
+    if (el.dataset.on) { data[el.dataset.on].on = el.checked; el.closest('.sec').classList.toggle('off', !el.checked); refresh(); return; }
+    if (el.dataset.p && el.tagName === 'SELECT') { setP(data, el.dataset.p, el.value); refresh(); return; }
+    const item = el.closest('.res-item'); if (!item) return;
+    const r = data.res[+item.dataset.ri];
+    if (el.dataset.r === 'fig') { r.fig = el.checked; resUI(); refresh(); }
+    if (el.dataset.up !== undefined && el.files && el.files[0]) loadImg(el.files[0], r);
+  });
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.th) { data.tema = t.dataset.th; themesUI(); refresh(); }
+    else if (t.dataset.rdel !== undefined) { data.res.splice(+t.dataset.rdel, 1); resUI(); refresh(); }
+    else if (t.dataset.rimg !== undefined) { const r = data.res[+t.dataset.rimg]; r.img = null; r.iw = r.ih = 0; resUI(); refresh(); }
+  });
+  $('#res-add').addEventListener('click', () => { if (data.res.length >= 6) return; data.res.push(RES()); resUI(); refresh(); const last = $$('.res-item').pop(); if (last) last.querySelector('textarea').focus(); });
+  $('#example').addEventListener('click', () => { data = merge(EMPTY(), JSON.parse(JSON.stringify(EXAMPLE))); fillForm(); refresh(); toast('Cargamos un ejemplo ficticio. Reemplazalo con tu trabajo.'); });
+  $('#clear').addEventListener('click', () => { data = EMPTY(); fillForm(); refresh(); });
+
+  function loadImg(file, r){
+    if (file.size > 15e6) return toast('La imagen es muy pesada (máximo 15 MB).');
+    const fr = new FileReader();
+    fr.onload = () => {
+      const im = new Image();
+      im.onload = () => {
+        const max = 1800, sc = Math.min(1, max / Math.max(im.width, im.height));
+        const c = document.createElement('canvas'); c.width = Math.round(im.width*sc); c.height = Math.round(im.height*sc);
+        const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0,0,c.width,c.height); ctx.drawImage(im, 0, 0, c.width, c.height);
+        r.img = file.type === 'image/png' ? c.toDataURL('image/png') : c.toDataURL('image/jpeg', 0.9);
+        r.iw = c.width; r.ih = c.height; resUI(); refresh();
+      };
+      im.onerror = () => toast('No pudimos leer esa imagen. Probá con PNG o JPG.');
+      im.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  }
+
+  function toast(m){ const el = $('#toast'); el.textContent = m; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(()=>el.classList.remove('show'), 2800); }
+
+  /* ---------- Exportar a PowerPoint ---------- */
+  let libP = null;
+  function lib(){
+    if (window.PptxGenJS) return Promise.resolve();
+    if (!libP) libP = new Promise((ok, fail) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js'; s.onload = ok; s.onerror = () => { libP = null; fail(); }; document.head.appendChild(s); });
+    return libP;
+  }
+  $('#pptx').addEventListener('click', async () => {
+    const btn = $('#pptx'); btn.disabled = true; btn.textContent = 'Preparando…';
+    try {
+      await lib();
+      const pptx = new PptxGenJS(); pptx.layout = 'LAYOUT_WIDE';
+      pptx.title = data.portada.titulo.trim() || 'Presentación'; pptx.author = data.portada.autores.trim() || '';
+      const SHP = {rect:pptx.ShapeType.rect, round:pptx.ShapeType.roundRect, ellipse:pptx.ShapeType.ellipse, arrow:pptx.ShapeType.rightArrow};
+      build(data.tema).forEach(sl => {
+        const s = pptx.addSlide(); s.background = {color:'FFFFFF'};
+        sl.els.forEach(el => {
+          const box = {x:el.x, y:el.y, w:el.w, h:el.h};
+          const line = el.line ? {color:el.line, width:el.dash?1:1.5, dashType:el.dash?'dash':'solid'} : {type:'none'};
+          if (el.k === 'image') { s.addImage(Object.assign({data:el.src.replace(/^data:/, '')}, box)); return; }
+          if (el.k === 'rect' || el.k === 'arrow') { s.addShape(el.k === 'arrow' ? SHP.arrow : SHP.rect, Object.assign({fill:{color:el.fill}, line}, box)); return; }
+          const k = el.fitK || 1, runs = [];
+          el.paras.forEach((p, i) => {
+            const rs = p.r || [{t:p.t}], s2 = Math.round(p.s*k*2)/2;
+            rs.forEach((r, j) => runs.push({text:r.t, options:{fontSize:s2, bold:!!(r.b ?? p.b), italic:!!(p.ph||p.it), color: p.ph ? PH : (r.c || p.c || INK), fontFace:'Arial',
+              bullet: p.bu ? {indent:14} : false, paraSpaceAfter: i < el.paras.length-1 ? Math.round(s2*0.35) : 0, breakLine: j === rs.length-1 && i < el.paras.length-1}}));
+          });
+          const o = Object.assign({}, box, {margin:Math.round((el.inset ?? 0.1)*72), valign:el.valign||'top', align:el.align||'left', line, fit:'none'});
+          if (el.fill) { o.fill = {color:el.fill}; }
+          o.shape = el.shape === 'ellipse' ? SHP.ellipse : (el.radius ? SHP.round : SHP.rect);
+          if (el.radius && el.shape !== 'ellipse') o.rectRadius = el.radius;
+          s.addText(runs, o);
+        });
+      });
+      const name = (data.archivo.trim() || 'presentacion').replace(/[\\/:*?"<>|]+/g, '').slice(0, 60) || 'presentacion';
+      await pptx.writeFile({fileName: name + '.pptx'});
+      toast('¡Listo! Abrí el archivo en PowerPoint o Google Slides.');
+      if (window.va) window.va('event', {name:'descarga_presentacion'});
+    } catch (err) {
+      console.error(err); toast('No se pudo generar el archivo. Revisá tu conexión e intentá de nuevo.');
+    } finally { btn.disabled = false; btn.textContent = 'Descargar PowerPoint (.pptx)'; }
+  });
+
+  fillForm(); refresh();
+  window.addEventListener('resize', autosize);
+})();
+</script>
+</body>
+</html>
