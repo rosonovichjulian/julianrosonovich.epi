@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo escribir el título de tu investigación · Guía gratuita | Julián Rosonovich</title>
+<meta name="description" content="Guía gratuita para escribir el título de un trabajo de investigación en salud: fórmula, tips, ejemplos de antes y después y un revisor para chequear tu título.">
+<meta property="og:title" content="Cómo escribir el título de tu investigación">
+<meta property="og:description" content="Fórmula, tips, ejemplos y un revisor gratuito para que tu título diga exactamente qué estudiaste.">
+<link rel="icon" type="image/png" href="/plataforma/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2D51; --navy-2:#163E6B; --teal:#12888C; --teal-soft:#7FD3D3; --mint:#EEF6F6;
+  --ink:#1E2A36; --muted:#5A6B7B; --line:#C9D3DD; --bg:#FFFFFF; --radius:12px; --max:1080px;
+  --bad:#B42318; --bad-bg:#FEF3F2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--navy);margin:0;line-height:1.2}
+a{color:var(--teal);text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
+
+header{border-bottom:1px solid var(--line);background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo img{height:40px;width:auto;display:block}
+.logo-text{display:flex;flex-direction:column;line-height:1.15}
+.logo-text strong{font-family:Montserrat,sans-serif;font-size:16px;font-weight:700}
+.logo-text span{font-size:12px;color:var(--teal);font-weight:600;letter-spacing:.06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:Montserrat,sans-serif;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s;background:none}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:#0E7478;color:#fff}
+.btn-ghost{border-color:var(--navy);color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+
+.hero{background:var(--navy);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 88% 10%,rgba(18,136,140,.38),transparent 70%)}
+.hero .wrap{position:relative}
+.hero .eyebrow{color:var(--teal-soft)}
+.hero h1{color:#fff;font-size:clamp(30px,4.6vw,46px);margin:12px 0 14px;max-width:780px}
+.hero h1 em{font-style:normal;color:var(--teal-soft)}
+.hero p{color:#D5DEE8;max-width:680px;margin:0;font-size:18px}
+.jump{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.jump a{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 15px;font-size:15px;color:#D5DEE8}
+.jump a:hover{background:rgba(255,255,255,.14);color:#fff}
+
+main section{padding:48px 0}
+.sec-head{margin-bottom:22px;max-width:720px}
+.sec-head h2{font-size:clamp(23px,3vw,30px);margin:8px 0 8px}
+.sec-head p{margin:0;color:var(--muted)}
+
+/* Fórmula */
+.formula{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px}
+.part{flex:1 1 180px;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;background:#fff}
+.part b{display:block;font-family:Montserrat,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.part span{color:var(--muted);font-size:15px}
+.part.opt{border-style:dashed;background:#FBFCFD}
+.plus{display:grid;place-items:center;font-family:Montserrat,sans-serif;font-weight:700;color:var(--teal);font-size:22px}
+.built{margin-top:16px;background:var(--mint);border-radius:var(--radius);padding:18px 20px;font-size:18px}
+.built .lbl{display:block;font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.v{color:var(--teal);font-weight:600}
+.p{background:#fff;border-radius:6px;padding:0 5px;font-weight:600;color:var(--navy)}
+
+/* Tips */
+.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tip{border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:flex;gap:16px;background:#fff}
+.tip .n{flex-shrink:0;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-weight:700;font-size:16px}
+.tip h3{font-size:17px;margin-bottom:4px}
+.tip p{margin:0;color:var(--muted);font-size:15.5px}
+.tip .ej{display:block;margin-top:8px;font-size:15px;color:var(--ink)}
+.tip .ej s{color:var(--bad)}
+
+/* Antes / después */
+.cases{display:flex;flex-direction:column;gap:16px}
+.case{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px 20px;align-items:start}
+.row + .row{border-top:1px solid var(--line)}
+.row .k{font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding-top:2px}
+.row.bad .k{color:var(--bad)}
+.row.good{background:var(--mint)}
+.row.good .k{color:var(--teal)}
+.row .t{font-size:17px;font-weight:600;color:var(--navy)}
+.row.bad .t{color:var(--ink);font-weight:400}
+.row .why{display:block;font-size:15px;color:var(--muted);font-weight:400;margin-top:4px}
+
+/* Revisor */
+.checker{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:start}
+.box{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff;box-shadow:0 18px 40px -30px rgba(14,45,81,.45)}
+.box label{display:block;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;color:var(--navy);margin-bottom:8px}
+textarea{width:100%;min-height:110px;font:inherit;font-size:17px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#FBFCFD;color:var(--ink);resize:vertical}
+textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+.meter{display:flex;align-items:center;gap:12px;margin:14px 0 4px;font-size:15px;color:var(--muted)}
+.bar{flex:1;height:8px;border-radius:99px;background:#E6EDF2;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s,background .2s}
+.alerts{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.alerts li{font-size:15px;border-radius:8px;padding:8px 12px}
+.alerts li.warn{background:var(--bad-bg);color:var(--bad)}
+.alerts li.ok{background:var(--mint);color:#0B5E61}
+.list{display:flex;flex-direction:column;gap:10px}
+.list h3{font-size:17px;margin-bottom:4px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:16px;cursor:pointer}
+.chk input{accent-color:var(--teal);width:19px;height:19px;margin-top:3px;flex-shrink:0}
+.score{margin-top:10px;font-family:Montserrat,sans-serif;font-weight:700;color:var(--navy)}
+
+.help{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--navy);border-radius:18px;padding:28px 32px;color:#fff}
+.help h2{color:#fff;font-size:21px;margin-bottom:4px}
+.help p{margin:0;color:#D5DEE8}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:860px){.tips{grid-template-columns:1fr}.checker{grid-template-columns:1fr}}
+@media (max-width:620px){
+  body{font-size:16px}.wrap{padding:0 16px}.hero{padding:42px 0 48px}main section{padding:36px 0}
+  .logo-text span{display:none}.nav .btn{padding:9px 14px;font-size:14px}
+  .plus{width:100%;font-size:18px}.row{grid-template-columns:1fr;gap:4px}
+  .help{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo" aria-label="Volver al inicio">
+      <img src="/plataforma/logo.png" alt="">
+      <span class="logo-text"><strong>Julián Rosonovich</strong><span>EPIDEMIOLOGÍA · METODOLOGÍA</span></span>
+    </a>
+    <a class="btn btn-ghost" href="/recursos/">Más recursos gratis</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Guía gratuita</span>
+    <h1>Cómo escribir el <em>título</em> de tu trabajo de investigación</h1>
+    <p>El título es lo primero que lee el jurado, el comité o el revisor de la revista. Tiene que decir qué estudiaste, en quiénes y dónde, sin palabras de más.</p>
+    <nav class="jump" aria-label="Secciones">
+      <a href="#formula">La fórmula</a>
+      <a href="#tips">10 tips</a>
+      <a href="#ejemplos">Antes y después</a>
+      <a href="#revisor">Revisá tu título</a>
+    </nav>
+  </div>
+</section>
+
+<main>
+<section id="formula">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">La fórmula</span>
+      <h2>Cuatro piezas, en este orden</h2>
+      <p>Casi cualquier título de un estudio en salud se arma con estas piezas. El tiempo va solo cuando el momento cambia el resultado.</p>
+    </div>
+    <div class="formula">
+      <div class="part"><b>Variables</b><span>Qué estudiaste: las mismas del objetivo general.</span></div>
+      <div class="plus" aria-hidden="true">+</div>
+      <div class="part"><b>Población</b><span>En quiénes o en qué unidad (pacientes, viviendas, estudiantes).</span></div>
+      <div class="plus" aria-hidden="true">+</div>
+      <div class="part"><b>Lugar</b><span>Dónde: institución, ciudad o región.</span></div>
+      <div class="plus" aria-hidden="true">+</div>
+      <div class="part opt"><b>Tiempo</b><span>Año o período, si corresponde.</span></div>
+    </div>
+    <div class="built">
+      <span class="lbl">Ejemplo armado</span>
+      <span class="v">Estrés percibido</span> y <span class="v">calidad del sueño</span> en <span class="p">estudiantes de Medicina</span> de <span class="p">una universidad de Córdoba</span>, 2026
+    </div>
+  </div>
+</section>
+
+<section id="tips" style="background:var(--mint)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">10 tips</span>
+      <h2>Lo que tiene que cumplir un buen título</h2>
+    </div>
+    <div class="tips">
+      <div class="tip"><div class="n">1</div><div><h3>Que se entienda solo</h3><p>Alguien que no leyó tu trabajo tiene que saber de qué trata solo con el título.</p></div></div>
+      <div class="tip"><div class="n">2</div><div><h3>Incluí las variables principales</h3><p>Las mismas que aparecen en tu pregunta y en tu objetivo general. Si no están en el título, algo no está alineado.</p></div></div>
+      <div class="tip"><div class="n">3</div><div><h3>Nombrá la población y el lugar</h3><p>No es lo mismo estudiar a adultos mayores que a residentes, ni un hospital público que uno privado.</p></div></div>
+      <div class="tip"><div class="n">4</div><div><h3>Año, solo si cambia el resultado</h3><p>Va en prevalencias, vigilancia, brotes o enfermedades estacionales. En una validación o un experimento de laboratorio, no hace falta.</p></div></div>
+      <div class="tip"><div class="n">5</div><div><h3>Breve y preciso</h3><p>Apuntá a unas 15 palabras. Si pasa de 20, seguro sobra algo. Revisá además el límite de tu facultad o de la revista.</p></div></div>
+      <div class="tip"><div class="n">6</div><div><h3>Sacá las palabras vacías</h3><p>No aportan información y alargan el título.<span class="ej"><s>Estudio de…</s> · <s>Análisis de…</s> · <s>Investigación sobre…</s> · <s>Un acercamiento a…</s></span></p></div></div>
+      <div class="tip"><div class="n">7</div><div><h3>Sin siglas ni abreviaturas</h3><p>Escribí los términos completos. <span class="ej"><s>HTA</s> → hipertensión arterial · <s>CAPS</s> → centro de salud</span></p></div></div>
+      <div class="tip"><div class="n">8</div><div><h3>No adelantes el resultado</h3><p>En un proyecto o una tesis todavía no sabés qué vas a encontrar. El título describe qué se estudia, no qué se concluye.</p></div></div>
+      <div class="tip"><div class="n">9</div><div><h3>Coherente de punta a punta</h3><p>Título, pregunta y objetivo general tienen que hablar de las mismas variables y la misma población.</p></div></div>
+      <div class="tip"><div class="n">10</div><div><h3>Cuidá el formato</h3><p>Nombres científicos en cursiva (<i>Aedes aegypti</i>), mayúscula solo al inicio y en nombres propios, y sin punto final.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="ejemplos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Antes y después</span>
+      <h2>Tres títulos corregidos</h2>
+    </div>
+    <div class="cases">
+      <div class="case">
+        <div class="row bad"><span class="k">✗ Antes</span><span class="t">Estudio sobre el dengue en Córdoba<span class="why">Palabra vacía al inicio, sin variables ni población: no se sabe qué se midió.</span></span></div>
+        <div class="row good"><span class="k">✓ Después</span><span class="t">Prácticas preventivas domiciliarias y presencia de larvas de <i>Aedes aegypti</i> en viviendas de Córdoba, 2026</span></div>
+      </div>
+      <div class="case">
+        <div class="row bad"><span class="k">✗ Antes</span><span class="t">Análisis de la influencia que tiene el estrés en el rendimiento de los alumnos de la facultad<span class="why">Largo, empieza con "Análisis de" y la población es vaga ("los alumnos de la facultad").</span></span></div>
+        <div class="row good"><span class="k">✓ Después</span><span class="t">Estrés percibido y rendimiento académico en estudiantes de Medicina de una universidad de Córdoba</span></div>
+      </div>
+      <div class="case">
+        <div class="row bad"><span class="k">✗ Antes</span><span class="t">Evaluación de pacientes con HTA en el CAPS<span class="why">Siglas, "evaluación" no dice qué se evaluó y falta el lugar concreto.</span></span></div>
+        <div class="row good"><span class="k">✓ Después</span><span class="t">Control de la presión arterial en adultos con hipertensión atendidos en un centro de salud de Córdoba, 2025</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="revisor" style="background:var(--mint)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Revisor gratuito</span>
+      <h2>Revisá tu título</h2>
+      <p>Escribilo abajo: te marco el largo y algunos errores frecuentes. Después completá el checklist con lo que solo vos podés juzgar.</p>
+    </div>
+    <div class="checker">
+      <div class="box">
+        <label for="tit">Tu título</label>
+        <textarea id="tit" placeholder="Ej.: Estrés percibido y calidad del sueño en estudiantes de Medicina de una universidad de Córdoba, 2026"></textarea>
+        <div class="meter"><div class="bar"><i id="bar"></i></div><span id="cnt">0 palabras</span></div>
+        <ul class="alerts" id="alerts"></ul>
+      </div>
+      <div class="box list">
+        <h3>Checklist</h3>
+        <label class="chk"><input type="checkbox"> Están las variables principales</label>
+        <label class="chk"><input type="checkbox"> Están la población y el lugar</label>
+        <label class="chk"><input type="checkbox"> El año está solo si el momento cambia el resultado</label>
+        <label class="chk"><input type="checkbox"> No adelanta el resultado</label>
+        <label class="chk"><input type="checkbox"> Coincide con mi pregunta y mi objetivo general</label>
+        <label class="chk"><input type="checkbox"> Los nombres científicos van en cursiva</label>
+        <div class="score" id="score">0 de 6</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="help">
+      <div><h2>¿Querés que revise tu título y tu proyecto?</h2><p>Asesoría de tesis, análisis de datos y capacitaciones para equipos de salud.</p></div>
+      <a class="btn btn-primary" href="https://wa.me/5493515288994?text=Hola%20Juli%C3%A1n%2C%20vengo%20desde%20la%20gu%C3%ADa%20de%20t%C3%ADtulos%20y%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Julián Rosonovich · Epidemiología y Metodología de la Investigación en Salud</span>
+    <a href="https://www.instagram.com/julianrosonovich.epi/" target="_blank" rel="noopener">@julianrosonovich.epi</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $ = function(s){ return document.querySelector(s); };
+  $('#y').textContent = new Date().getFullYear();
+
+  var VACIAS = ['estudio de','estudio sobre','análisis de','analisis de','investigación sobre','investigacion sobre','investigación de','un acercamiento','aproximación a','evaluación de','evaluacion de','determinación de','trabajo sobre','informe sobre'];
+  var SIGLAS_OK = ['VIH','SIDA','COVID-19','COVID','ADN','ARN'];
+
+  function revisar(){
+    var t = $('#tit').value.trim();
+    var palabras = t ? t.split(/\s+/).length : 0;
+    $('#cnt').textContent = palabras + (palabras === 1 ? ' palabra' : ' palabras');
+    var bar = $('#bar');
+    bar.style.width = Math.min(100, palabras / 25 * 100) + '%';
+    bar.style.background = palabras > 20 ? '#B42318' : (palabras > 15 ? '#C27C0E' : '#12888C');
+
+    var out = [];
+    if (!t) { $('#alerts').innerHTML = ''; return; }
+    var low = t.toLowerCase();
+    if (palabras > 20) out.push(['warn', 'Tiene más de 20 palabras: buscá qué sobra.']);
+    else if (palabras > 15) out.push(['warn', 'Está algo largo: ¿hay alguna palabra que no aporte?']);
+    else if (palabras < 6) out.push(['warn', 'Es muy corto: ¿están las variables, la población y el lugar?']);
+    VACIAS.forEach(function(v){ if (low.indexOf(v) === 0) out.push(['warn', 'Empieza con "' + t.slice(0, v.length) + '": probá sacarlo y arrancar por las variables.']); });
+    var siglas = (t.match(/\b[A-ZÁÉÍÓÚÑ]{2,}(?:-\d+)?\b/g) || []).filter(function(s){ return SIGLAS_OK.indexOf(s) === -1; });
+    if (siglas.length) out.push(['warn', 'Parece tener siglas (' + siglas.join(', ') + '): escribilas completas.']);
+    if (/\.\s*$/.test(t)) out.push(['warn', 'Los títulos no llevan punto final.']);
+    if (/^¿|\?$/.test(t)) out.push(['warn', 'Está escrito como pregunta: el título describe, la pregunta va en el planteo del problema.']);
+    if (!out.length) out.push(['ok', 'Sin errores de forma. Ahora completá el checklist.']);
+
+    var ul = $('#alerts'); ul.innerHTML = '';
+    out.forEach(function(a){ var li = document.createElement('li'); li.className = a[0]; li.textContent = a[1]; ul.appendChild(li); });
+  }
+  $('#tit').addEventListener('input', revisar);
+
+  var checks = document.querySelectorAll('.chk input');
+  function puntaje(){
+    var n = 0; checks.forEach(function(c){ if (c.checked) n++; });
+    $('#score').textContent = n + ' de ' + checks.length + (n === checks.length ? ' · ¡Tu título está listo!' : '');
+  }
+  checks.forEach(function(c){ c.addEventListener('change', puntaje); });
+})();
+</script>
+</body>
+</html>
