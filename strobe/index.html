@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist STROBE en español · Herramienta gratuita | Julián Rosonovich</title>
+<meta name="description" content="Checklist STROBE interactiva y gratuita para reportar estudios observacionales (cohortes, casos y controles, transversales): tildá cada ítem, anotá la página y descargala en PDF.">
+<meta property="og:title" content="Checklist STROBE interactiva · Gratis">
+<meta property="og:description" content="Los 22 ítems de STROBE adaptados a tu diseño, para que a tu artículo o tesis no le falte nada.">
+<link rel="icon" type="image/png" href="/plataforma/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2D51; --navy-2:#163E6B; --teal:#12888C; --teal-soft:#7FD3D3; --mint:#EEF6F6;
+  --ink:#1E2A36; --muted:#5A6B7B; --line:#C9D3DD; --bg:#FFFFFF; --radius:12px; --max:1080px;
+  --warn:#9A5B13; --warn-bg:#FFF6EA;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--navy);margin:0;line-height:1.2}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
+
+header{border-bottom:1px solid var(--line);background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo:hover{text-decoration:none}
+.logo img{height:40px;width:auto;display:block}
+.logo-text{display:flex;flex-direction:column;line-height:1.15}
+.logo-text strong{font-family:Montserrat,sans-serif;font-size:16px;font-weight:700}
+.logo-text span{font-size:12px;color:var(--teal);font-weight:600;letter-spacing:.06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:Montserrat,sans-serif;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s;background:none;text-decoration:none}
+.btn:hover{transform:translateY(-1px);text-decoration:none}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:#0E7478;color:#fff}
+.btn-ghost{border-color:var(--navy);color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+
+.hero{background:var(--navy);color:#fff;padding:52px 0 58px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 88% 10%,rgba(18,136,140,.38),transparent 70%)}
+.hero .wrap{position:relative}
+.hero .eyebrow{color:var(--teal-soft)}
+.hero h1{color:#fff;font-size:clamp(30px,4.6vw,46px);margin:12px 0 14px;max-width:800px}
+.hero h1 em{font-style:normal;color:var(--teal-soft)}
+.hero p{color:#D5DEE8;max-width:700px;margin:0;font-size:18px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.facts span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 15px;font-size:15px;color:#D5DEE8}
+
+main section{padding:40px 0}
+.note{display:flex;gap:14px;align-items:flex-start;background:var(--warn-bg);border:1px solid #F1D3A8;border-radius:var(--radius);padding:16px 20px;color:#5B3A0F;font-size:16px}
+.note b{color:#3F2708}
+
+/* Controles */
+.setup{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:end;margin-top:22px}
+.field label,.lbl{display:block;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;color:var(--navy);margin-bottom:8px}
+input[type=text]{width:100%;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#FBFCFD;color:var(--ink)}
+input[type=text]:focus{outline:none;border-color:var(--teal);background:#fff}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{font:inherit;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.prog{flex:1 1 240px;display:flex;align-items:center;gap:12px;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;color:var(--navy)}
+.track{flex:1;height:10px;border-radius:99px;background:#E6EDF2;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+.actions{display:flex;gap:8px}
+.actions .btn{padding:9px 16px;font-size:14px}
+
+/* Lista */
+.sec{margin-top:30px}
+.sec h2{font-size:20px;padding-bottom:10px;border-bottom:2px solid var(--navy);margin-bottom:6px}
+.item{display:grid;grid-template-columns:28px 52px 1fr 220px;gap:14px;align-items:start;padding:16px 4px;border-bottom:1px solid var(--line)}
+.item input[type=checkbox]{width:22px;height:22px;margin-top:3px;accent-color:var(--teal);cursor:pointer}
+.num{font-family:Montserrat,sans-serif;font-weight:700;color:var(--teal);font-size:15px;padding-top:2px}
+.body h3{font-size:16.5px;margin-bottom:4px}
+.body ul{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:4px;color:#33414E;font-size:16px}
+.body li .k{font-weight:600;color:var(--navy);margin-right:4px}
+.star{display:inline-block;margin-top:6px;font-size:13.5px;color:var(--muted)}
+.pg input{font-size:15px;padding:8px 10px}
+.pg span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.item.done .body h3{color:var(--teal)}
+.item.done{background:#F6FBFB}
+
+.src{margin-top:34px;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;background:#FBFCFD;font-size:15.5px;color:#33414E}
+.src h3{font-size:16px;margin-bottom:8px}
+.src p{margin:0 0 8px}
+.src ul{margin:6px 0 0;padding-left:18px}
+
+.help{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--navy);border-radius:18px;padding:28px 32px;color:#fff}
+.help h2{color:#fff;font-size:21px;margin-bottom:4px}
+.help p{margin:0;color:#D5DEE8}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.print-head{display:none}
+
+@media (max-width:760px){
+  .setup{grid-template-columns:1fr}
+  .item{grid-template-columns:26px 44px 1fr}
+  .pg{grid-column:3}
+}
+@media (max-width:620px){
+  body{font-size:16px}.wrap{padding:0 16px}.hero{padding:40px 0 44px}
+  .logo-text span{display:none}.nav .btn{padding:9px 14px;font-size:14px;white-space:nowrap}.logo-text strong{white-space:nowrap}
+  .help{flex-direction:column;align-items:flex-start}
+  .actions{width:100%}.actions .btn{flex:1}
+}
+@media print{
+  header,.hero,.bar,.setup,.help,footer,.note,.no-print{display:none !important}
+  body{font-size:11.5pt}
+  main section{padding:0}
+  .print-head{display:block;margin-bottom:10px}
+  .print-head h1{font-size:17pt}
+  .print-head p{margin:4px 0 0;color:#333}
+  .item{grid-template-columns:18px 34px 1fr 150px;padding:8px 0;break-inside:avoid;background:none !important}
+  .item input[type=checkbox]{width:14px;height:14px}
+  .pg span{display:none}
+  .pg input{border:none;border-bottom:1px solid #999;border-radius:0;background:none;padding:2px 0}
+  .sec{margin-top:14px}
+  .sec h2{font-size:12.5pt}
+  .src{break-inside:avoid;margin-top:16px}
+}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo" aria-label="Volver al inicio">
+      <img src="/plataforma/logo.png" alt="">
+      <span class="logo-text"><strong>Julián Rosonovich</strong><span>EPIDEMIOLOGÍA · METODOLOGÍA</span></span>
+    </a>
+    <a class="btn btn-ghost" href="/recursos/">Más recursos gratis</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Herramienta gratuita</span>
+    <h1>Checklist <em>STROBE</em> interactiva</h1>
+    <p>Revisá que tu artículo o tesis de un estudio observacional tenga toda la información necesaria. Tildá cada ítem, anotá en qué página está y descargala en PDF.</p>
+    <div class="facts"><span>22 ítems</span><span>Cohortes · Casos y controles · Transversales</span><span>Se guarda en tu navegador</span></div>
+  </div>
+</section>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="note">
+      <span aria-hidden="true">⚠️</span>
+      <div><b>STROBE es una guía para reportar, no para evaluar la calidad</b> de un estudio. Te ayuda a contar tu investigación completa y clara. Los textos de esta página son un resumen orientativo: para enviar a una revista, usá la versión oficial (enlaces al final).</div>
+    </div>
+
+    <div class="setup">
+      <div class="field"><label for="tt">Título de tu trabajo (opcional)</label><input type="text" id="tt" placeholder="Aparece en el PDF que descargues"></div>
+      <div><span class="lbl" id="dl">Diseño de tu estudio</span>
+        <div class="seg" role="group" aria-labelledby="dl">
+          <button type="button" data-d="coh" aria-pressed="true">Cohortes</button>
+          <button type="button" data-d="cc" aria-pressed="false">Casos y controles</button>
+          <button type="button" data-d="tr" aria-pressed="false">Transversal</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="prog"><span id="pt">0 de 22</span><div class="track"><i id="pb"></i></div></div>
+    <div class="actions">
+      <button class="btn btn-primary" type="button" id="pdf">Descargar PDF</button>
+      <button class="btn btn-ghost" type="button" id="rst">Reiniciar</button>
+    </div>
+  </div>
+</div>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="print-head"><h1>Checklist STROBE</h1><p id="ph"></p></div>
+    <div id="list"></div>
+
+    <div class="src">
+      <h3>Fuente y versión oficial</h3>
+      <p>Resumen orientativo en español elaborado por Julián Rosonovich a partir de la Declaración STROBE: von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP; Iniciativa STROBE. <i>The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies.</i> 2007. No reemplaza al documento oficial.</p>
+      <ul>
+        <li>Versión oficial en español (Gac Sanit. 2008;22(2):144-50): <a href="https://www.strobe-statement.org/translations" target="_blank" rel="noopener">strobe-statement.org/translations</a></li>
+        <li>Checklists oficiales por diseño (Word y PDF): <a href="https://www.equator-network.org/reporting-guidelines/strobe/" target="_blank" rel="noopener">EQUATOR Network</a></li>
+        <li>Explicación y ejemplos de cada ítem (documento E&amp;E): <a href="https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040297" target="_blank" rel="noopener">PLoS Medicine, 2007</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="no-print">
+  <div class="wrap">
+    <div class="help">
+      <div><h2>¿Querés que revise tu manuscrito con STROBE?</h2><p>Asesoría de tesis, análisis de datos y preparación de artículos para publicar.</p></div>
+      <a class="btn btn-primary" href="https://wa.me/5493515288994?text=Hola%20Juli%C3%A1n%2C%20vengo%20desde%20la%20checklist%20STROBE%20y%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Julián Rosonovich · Epidemiología y Metodología de la Investigación en Salud</span>
+    <a href="https://www.instagram.com/julianrosonovich.epi/" target="_blank" rel="noopener">@julianrosonovich.epi</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Ítems: texto común o por diseño {coh, cc, tr}. star = informar por grupo.
+  var S = [
+    {s:'Título y resumen', items:[
+      {n:'1', t:'Título y resumen', sub:[
+        ['a','Indicá el diseño del estudio con un término habitual en el título o en el resumen.'],
+        ['b','Ofrecé en el resumen una síntesis informativa y equilibrada de lo que se hizo y lo que se encontró.']]}]},
+    {s:'Introducción', items:[
+      {n:'2', t:'Contexto y fundamentos', sub:[['','Explicá el contexto científico y las razones que justifican la investigación.']]},
+      {n:'3', t:'Objetivos', sub:[['','Indicá los objetivos específicos, incluida cualquier hipótesis definida de antemano.']]}]},
+    {s:'Métodos', items:[
+      {n:'4', t:'Diseño del estudio', sub:[['','Presentá al comienzo del artículo los elementos clave del diseño.']]},
+      {n:'5', t:'Ámbito', sub:[['','Describí el ámbito, los lugares y las fechas relevantes: períodos de reclutamiento, exposición, seguimiento y recolección de datos.']]},
+      {n:'6', t:'Participantes', sub:[
+        ['a',{coh:'Criterios de elegibilidad, fuentes y métodos de selección de los participantes. Describí los métodos de seguimiento.',
+              cc:'Criterios de elegibilidad, fuentes y métodos de identificación de los casos y de selección de los controles. Explicá por qué se eligieron esos casos y controles.',
+              tr:'Criterios de elegibilidad, fuentes y métodos de selección de los participantes.'}],
+        ['b',{coh:'Si hubo apareamiento: criterios usados y número de expuestos y no expuestos.',
+              cc:'Si hubo apareamiento: criterios usados y número de controles por cada caso.',
+              tr:null}]]},
+      {n:'7', t:'Variables', sub:[['','Definí con claridad todos los resultados, exposiciones, predictores, posibles confusores y modificadores del efecto. Si corresponde, indicá los criterios diagnósticos.']]},
+      {n:'8', t:'Fuentes de datos y medición', star:true, sub:[['','Para cada variable de interés, indicá las fuentes de datos y cómo se midió. Si hay más de un grupo, describí si los métodos de medición son comparables.']]},
+      {n:'9', t:'Sesgos', sub:[['','Describí las medidas que tomaste para abordar posibles fuentes de sesgo.']]},
+      {n:'10', t:'Tamaño muestral', sub:[['','Explicá cómo se determinó el tamaño de la muestra.']]},
+      {n:'11', t:'Variables cuantitativas', sub:[['','Explicá cómo se trataron en el análisis. Si las agrupaste, indicá qué grupos definiste y por qué.']]},
+      {n:'12', t:'Métodos estadísticos', sub:[
+        ['a','Describí todos los métodos estadísticos, incluidos los usados para controlar la confusión.'],
+        ['b','Describí los métodos para analizar subgrupos e interacciones.'],
+        ['c','Explicá cómo se trataron los datos faltantes.'],
+        ['d',{coh:'Si corresponde, explicá cómo se abordaron las pérdidas de seguimiento.',
+              cc:'Si corresponde, explicá cómo se tuvo en cuenta el apareamiento de casos y controles.',
+              tr:'Si corresponde, describí los métodos de análisis que consideran la estrategia de muestreo.'}],
+        ['e','Describí los análisis de sensibilidad.']]}]},
+    {s:'Resultados', items:[
+      {n:'13', t:'Participantes', star:true, sub:[
+        ['a','Indicá el número de participantes en cada etapa: potencialmente elegibles, evaluados, confirmados como elegibles, incluidos, con seguimiento completo y analizados.'],
+        ['b','Explicá los motivos de no participación en cada etapa.'],
+        ['c','Considerá usar un diagrama de flujo.']]},
+      {n:'14', t:'Datos descriptivos', star:true, sub:[
+        ['a','Describí las características de los participantes (demográficas, clínicas, sociales) y la información sobre exposiciones y posibles confusores.'],
+        ['b','Indicá el número de participantes con datos faltantes en cada variable de interés.'],
+        ['c',{coh:'Resumí el tiempo de seguimiento (por ejemplo, promedio y total).', cc:null, tr:null}]]},
+      {n:'15', t:'Datos de resultados', star:true, sub:[
+        ['',{coh:'Informá el número de eventos de resultado o medidas resumen a lo largo del tiempo.',
+             cc:'Informá el número de participantes en cada categoría de exposición o medidas resumen de la exposición.',
+             tr:'Informá el número de eventos de resultado o medidas resumen.'}]]},
+      {n:'16', t:'Resultados principales', sub:[
+        ['a','Presentá las estimaciones sin ajustar y, si corresponde, ajustadas por confusores, con su precisión (por ejemplo, IC 95 %). Indicá qué confusores se ajustaron y por qué.'],
+        ['b','Si categorizaste variables continuas, informá los límites de las categorías.'],
+        ['c','Si corresponde, traducí los riesgos relativos a riesgos absolutos para un período relevante.']]},
+      {n:'17', t:'Otros análisis', sub:[['','Informá otros análisis realizados: subgrupos, interacciones y análisis de sensibilidad.']]}]},
+    {s:'Discusión', items:[
+      {n:'18', t:'Resultados clave', sub:[['','Resumí los resultados principales en relación con los objetivos.']]},
+      {n:'19', t:'Limitaciones', sub:[['','Discutí las limitaciones, considerando fuentes de sesgo o imprecisión, y la dirección y magnitud de cualquier posible sesgo.']]},
+      {n:'20', t:'Interpretación', sub:[['','Dá una interpretación global prudente, considerando objetivos, limitaciones, multiplicidad de análisis, resultados de estudios similares y otra evidencia.']]},
+      {n:'21', t:'Generalización', sub:[['','Discutí hasta qué punto los resultados pueden aplicarse a otros contextos (validez externa).']]}]},
+    {s:'Otra información', items:[
+      {n:'22', t:'Financiación', sub:[['','Indicá la fuente de financiación y el papel de los financiadores en este estudio y, si corresponde, en el estudio original en el que se basa.']]}]}
+  ];
+  var STAR = {coh:'Informalo por separado para expuestos y no expuestos.', cc:'Informalo por separado para casos y controles.', tr:'Si corresponde, informalo por separado para expuestos y no expuestos.'};
+  var DN = {coh:'Estudio de cohortes', cc:'Estudio de casos y controles', tr:'Estudio transversal'};
+  var KEY = 'strobe-checklist-v1';
+  var state = {d:'coh', t:'', ck:{}, pg:{}};
+  try { var sv = JSON.parse(localStorage.getItem(KEY) || 'null'); if (sv && sv.d) state = Object.assign(state, sv); } catch(e){}
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
+
+  var list = document.getElementById('list');
+  function render(){
+    var d = state.d, h = '';
+    S.forEach(function(sec){
+      h += '<div class="sec"><h2>' + sec.s + '</h2>';
+      sec.items.forEach(function(it){
+        var lis = '';
+        it.sub.forEach(function(s){
+          var txt = typeof s[1] === 'string' ? s[1] : s[1][d];
+          if (!txt) return;
+          lis += '<li>' + (s[0] ? '<span class="k">(' + s[0] + ')</span>' : '') + esc(txt) + '</li>';
+        });
+        var on = !!state.ck[it.n];
+        h += '<div class="item' + (on ? ' done' : '') + '" data-n="' + it.n + '">' +
+          '<input type="checkbox" id="c' + it.n + '" aria-label="Ítem ' + it.n + ' cumplido"' + (on ? ' checked' : '') + '>' +
+          '<div class="num">' + it.n + '</div>' +
+          '<div class="body"><h3><label for="c' + it.n + '">' + it.t + '</label></h3><ul>' + lis + '</ul>' +
+          (it.star ? '<span class="star">* ' + STAR[d] + '</span>' : '') + '</div>' +
+          '<div class="pg"><input type="text" aria-label="Página o sección del ítem ' + it.n + '" placeholder="Página / sección" value="' + esc(state.pg[it.n] || '') + '"><span>o "No aplica" y por qué</span></div>' +
+          '</div>';
+      });
+      h += '</div>';
+    });
+    list.innerHTML = h;
+    progress();
+  }
+  function progress(){
+    var n = Object.keys(state.ck).filter(function(k){ return state.ck[k]; }).length;
+    document.getElementById('pt').textContent = n + ' de 22';
+    document.getElementById('pb').style.width = (n / 22 * 100) + '%';
+    document.getElementById('ph').textContent = (state.t ? state.t + ' · ' : '') + DN[state.d] + ' · ' + n + ' de 22 ítems revisados';
+  }
+  list.addEventListener('change', function(e){
+    var row = e.target.closest('.item'); if (!row || e.target.type !== 'checkbox') return;
+    state.ck[row.dataset.n] = e.target.checked; row.classList.toggle('done', e.target.checked); progress(); save();
+  });
+  list.addEventListener('input', function(e){
+    var row = e.target.closest('.item'); if (!row || e.target.type !== 'text') return;
+    state.pg[row.dataset.n] = e.target.value; save();
+  });
+  var tt = document.getElementById('tt'); tt.value = state.t;
+  tt.addEventListener('input', function(){ state.t = tt.value; progress(); save(); });
+  var btns = document.querySelectorAll('.seg button');
+  function setD(d){ state.d = d; btns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.d === d); }); render(); save(); }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ setD(b.dataset.d); }); });
+  document.getElementById('pdf').addEventListener('click', function(){ window.print(); });
+  document.getElementById('rst').addEventListener('click', function(){
+    state.ck = {}; state.pg = {}; state.t = ''; tt.value = ''; render(); save();
+  });
+  document.getElementById('y').textContent = new Date().getFullYear();
+  setD(state.d);
+})();
+</script>
+</body>
+</html>
