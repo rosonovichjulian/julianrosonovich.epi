@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clases de anatomía para preparar tu final · Clases virtuales | Julián Rosonovich</title>
+<meta name="description" content="Clases virtuales individuales de anatomía para preparar el examen final. Órganos y sistemas según lo que necesites, con la bibliografía de Latarjet – Ruiz Liard.">
+<meta property="og:title" content="Clases de anatomía para preparar tu final">
+<meta property="og:description" content="Clases virtuales individuales por Google Meet, plan de estudio personalizado y simulacros de examen oral.">
+<link rel="icon" type="image/png" href="/plataforma/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2D51; --navy-2:#163E6B; --teal:#12888C; --teal-soft:#7FD3D3; --mint:#EEF6F6;
+  --ink:#1E2A36; --muted:#5A6B7B; --line:#C9D3DD; --bg:#FFFFFF; --radius:12px; --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--navy);margin:0;line-height:1.2}
+a{color:var(--teal);text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
+
+header{border-bottom:1px solid var(--line);background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo img{height:40px;width:auto;display:block}
+.logo-text{display:flex;flex-direction:column;line-height:1.15}
+.logo-text strong{font-family:Montserrat,sans-serif;font-size:16px;font-weight:700}
+.logo-text span{font-size:12px;color:var(--teal);font-weight:600;letter-spacing:.06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:Montserrat,sans-serif;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s;background:none}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:#0E7478;color:#fff}
+.btn-ghost{border-color:var(--navy);color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-light{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-light:hover{background:rgba(255,255,255,.12)}
+
+.hero{background:var(--navy);color:#fff;padding:60px 0 68px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 88% 10%,rgba(18,136,140,.38),transparent 70%)}
+.hero .wrap{position:relative}
+.hero .eyebrow{color:var(--teal-soft)}
+.hero h1{color:#fff;font-size:clamp(30px,4.6vw,46px);margin:12px 0 14px;max-width:780px}
+.hero h1 em{font-style:normal;color:var(--teal-soft)}
+.hero p{color:#D5DEE8;max-width:680px;margin:0;font-size:18px}
+.hero-ctas{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.chips span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 15px;font-size:15px;color:#D5DEE8}
+
+main section{padding:52px 0}
+.sec-head{margin-bottom:24px;max-width:720px}
+.sec-head h2{font-size:clamp(23px,3vw,30px);margin:8px 0 8px}
+.sec-head p{margin:0;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;background:#fff}
+.card .ic{width:40px;height:40px;border-radius:10px;background:var(--mint);color:var(--teal);display:grid;place-items:center;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+
+.alt{background:var(--mint)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:22px;border:1px solid var(--line)}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-weight:700;margin-bottom:12px}
+.step h3{font-size:17px;margin-bottom:4px}
+.step p{margin:0;color:var(--muted);font-size:15.5px}
+
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+.about ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.about li{display:flex;gap:10px;align-items:flex-start}
+.about li::before{content:"";flex-shrink:0;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-top:9px}
+
+.help{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--navy);border-radius:18px;padding:32px 36px;color:#fff}
+.help h2{color:#fff;font-size:22px;margin-bottom:6px}
+.help p{margin:0;color:#D5DEE8}
+
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-template-columns:1fr;gap:20px}}
+@media (max-width:620px){
+  body{font-size:16px}.wrap{padding:0 16px}.hero{padding:44px 0 50px}main section{padding:38px 0}
+  .logo-text span{display:none}.nav .btn{padding:9px 14px;font-size:14px}
+  .grid,.steps{grid-template-columns:1fr}
+  .help{flex-direction:column;align-items:flex-start;padding:26px 24px}
+}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo" aria-label="Volver al inicio">
+      <img src="/plataforma/logo.png" alt="">
+      <span class="logo-text"><strong>Julián Rosonovich</strong><span>CLASES DE ANATOMÍA</span></span>
+    </a>
+    <a class="btn btn-ghost" href="/">Volver al inicio</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Docencia · Clases particulares</span>
+    <h1>Clases de <em>anatomía</em> para preparar tu final</h1>
+    <p>Clases virtuales individuales para llegar al examen con los temas claros y la seguridad de saber explicarlos. Trabajamos los órganos y sistemas que necesitás, con la bibliografía de Latarjet – Ruiz Liard.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://wa.me/5493515288994?text=Hola%20Juli%C3%A1n%2C%20quiero%20consultar%20por%20las%20clases%20de%20anatom%C3%ADa" target="_blank" rel="noopener">Consultá por WhatsApp</a>
+      <a class="btn btn-light" href="#incluye">Qué incluye</a>
+    </div>
+    <div class="chips">
+      <span>Clases individuales</span>
+      <span>Por Google Meet</span>
+      <span>Latarjet – Ruiz Liard</span>
+      <span>Simulacros de examen oral</span>
+    </div>
+  </div>
+</section>
+
+<main>
+<section id="incluye">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Qué incluye</span>
+      <h2>Una preparación pensada para tu examen</h2>
+      <p>No es una clase suelta: es un plan de trabajo armado según tu programa, tu nivel de avance y la fecha de tu final.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+        <h3>Diagnóstico inicial</h3>
+        <p>Revisamos el programa, qué temas ya tenés y cuáles te preocupan, y la fecha del examen.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
+        <h3>Plan de estudio personalizado</h3>
+        <p>Un cronograma de temas hasta el día del final, para que llegues con todo visto y repasado.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></div>
+        <h3>Clases por Google Meet</h3>
+        <p>Clases individuales de 2 horas, en días y horarios que acordamos según tu disponibilidad.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-8-5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5-4 8-8 10Z"/></svg></div>
+        <h3>Órganos y sistemas</h3>
+        <p>Abordamos los temas que necesitás, siguiendo la bibliografía de Latarjet – Ruiz Liard.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+        <h3>Material de apoyo</h3>
+        <p>Esquemas y resúmenes en PDF de cada tema, para repasar entre clases.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></div>
+        <h3>Simulacros de examen oral</h3>
+        <p>Practicás cómo exponer cada tema y recibís una devolución detallada para mejorar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>De la primera consulta al día del final</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Consulta</h3><p>Me escribís por WhatsApp con la materia, la carrera y la fecha del examen.</p></div>
+      <div class="step"><div class="n">2</div><h3>Plan</h3><p>Hacemos el diagnóstico y armamos el cronograma de temas.</p></div>
+      <div class="step"><div class="n">3</div><h3>Clases</h3><p>Dos clases semanales de 2 horas, con repaso y ejercitación al final de cada una.</p></div>
+      <div class="step"><div class="n">4</div><h3>Repaso final</h3><p>Simulacros de examen oral y, si hace falta, clases extras de repaso.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <div class="sec-head" style="margin:0">
+      <span class="eyebrow">Quién da las clases</span>
+      <h2>Julián Rosonovich</h2>
+      <p>Docente universitario en ciencias de la salud.</p>
+    </div>
+    <ul>
+      <li>Docente Universitario en Ciencias de la Salud (UNC).</li>
+      <li>Especialista en Epidemiología (UNC).</li>
+      <li>Experiencia en docencia de grado y posgrado, y como instructor docente en el Nuevo Hospital San Roque.</li>
+      <li>Clases orientadas a entender la anatomía, no solo a memorizarla, y a saber explicarla en el examen oral.</li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="help">
+      <div>
+        <h2>¿Tenés que rendir Anatomía?</h2>
+        <p>Escribime y te cuento disponibilidad, modalidad y valores.</p>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/5493515288994?text=Hola%20Juli%C3%A1n%2C%20quiero%20consultar%20por%20las%20clases%20de%20anatom%C3%ADa" target="_blank" rel="noopener">WhatsApp 351 528 8994</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Julián Rosonovich · Córdoba, Argentina</span>
+    <a href="https://www.instagram.com/julianrosonovich.epi/" target="_blank" rel="noopener">@julianrosonovich.epi</a>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
